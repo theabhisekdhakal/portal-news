@@ -1,0 +1,105 @@
+# Named explicitly so container/volume names (newsportal_backend_*) can't
+# collide with other unrelated "backend"-named compose projects that may
+# exist on the same Docker host.
+name: newsportal_backend
+
+# Shared by `init` and `web`: same image, same settings, same database.
+x-backend: &backend
+  build:
+    context: .
+  image: newsportal-backend
+  environment: &backend-env
+    SECRET_KEY: ${SECRET_KEY:-django-insecure-change-me-in-production}
+    DEBUG: ${DEBUG:-True}
+    ALLOWED_HOSTS: ${ALLOWED_HOSTS:-localhost,127.0.0.1}
+    DATABASE_URL: postgres://${POSTGRES_USER:-newsportal}:${POSTGRES_PASSWORD:-newsportal}@db:5432/${POSTGRES_DB:-newsportal}
+    REDIS_URL: redis://redis:6379/0
+    CSRF_TRUSTED_ORIGINS: ${CSRF_TRUSTED_ORIGINS:-}
+    SECURE_SSL_REDIRECT: ${SECURE_SSL_REDIRECT:-False}
+    GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+    EMAIL_HOST_USER: ${EMAIL_HOST_USER:-}
+    EMAIL_HOST_PASSWORD: ${EMAIL_HOST_PASSWORD:-}
+    CONTACT_RECEIVER_EMAIL: ${CONTACT_RECEIVER_EMAIL:-}
+    TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:-}
+  volumes:
+    - media_data:/app/media
+    - static_data:/app/staticfiles
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-newsportal}
+      POSTGRES_USER: ${POSTGRES_USER:-newsportal}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-newsportal}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U ${POSTGRES_USER:-newsportal} -d ${POSTGRES_DB:-newsportal}']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # One-shot setup: migrations + seeds (see docker-entrypoint.sh), switched
+  # per server from .env. Exits when done; `web` waits for it to succeed.
+  # Re-run on demand: `docker compose run --rm init`.
+  init:
+    <<: *backend
+    command: ['init']
+    restart: 'no'
+    environment:
+      <<: *backend-env
+      RUN_MIGRATIONS: ${RUN_MIGRATIONS:-True}
+      SEED_LOCATIONS: ${SEED_LOCATIONS:-True}
+      SEED_CATEGORIES: ${SEED_CATEGORIES:-True}
+      SEED_DEV_ACCOUNTS: ${SEED_DEV_ACCOUNTS:-False}
+      SUPERADMIN_EMAIL: ${SUPERADMIN_EMAIL:-}
+      SUPERADMIN_PASSWORD: ${SUPERADMIN_PASSWORD:-}
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    <<: *backend
+    restart: unless-stopped
+    ports:
+      # Frontend's docker-compose reaches this via host.docker.internal:8000
+      # (see ../frontend/docker-compose.yml) — keep this port fixed at 8000.
+      - '8000:8000'
+    depends_on:
+      init:
+        condition: service_completed_successfully
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  nginx:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports:
+      - '${NGINX_PORT:-80}:80'
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - static_data:/srv/static:ro
+      - media_data:/srv/media:ro
+    extra_hosts:
+      # Reaches the frontend compose project's published :3000 on the host.
+      - 'host.docker.internal:host-gateway'
+    depends_on:
+      - web
+
+volumes:
+  postgres_data:
+  media_data:
+  static_data:

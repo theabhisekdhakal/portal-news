@@ -1,0 +1,464 @@
+[
+  {
+    "code": "101",
+    "name": "Taplejung",
+    "name_np": "ताप्लेजुङ",
+    "province_code": "P1"
+  },
+  {
+    "code": "102",
+    "name": "Sankhuwasabha",
+    "name_np": "संखुवासभा",
+    "province_code": "P1"
+  },
+  {
+    "code": "103",
+    "name": "Solukhumbu",
+    "name_np": "सोलुखुम्बु",
+    "province_code": "P1"
+  },
+  {
+    "code": "104",
+    "name": "Okhaldhunga",
+    "name_np": "ओखलढुंगा",
+    "province_code": "P1"
+  },
+  {
+    "code": "105",
+    "name": "Khotang",
+    "name_np": "खोटाङ",
+    "province_code": "P1"
+  },
+  {
+    "code": "106",
+    "name": "Bhojpur",
+    "name_np": "भोजपुर",
+    "province_code": "P1"
+  },
+  {
+    "code": "107",
+    "name": "Dhankuta",
+    "name_np": "धनकुटा",
+    "province_code": "P1"
+  },
+  {
+    "code": "108",
+    "name": "Tehrathum",
+    "name_np": "तेहथुम",
+    "province_code": "P1"
+  },
+  {
+    "code": "109",
+    "name": "Panchthar",
+    "name_np": "पाँचथर",
+    "province_code": "P1"
+  },
+  {
+    "code": "110",
+    "name": "Ilam",
+    "name_np": "ईलाम",
+    "province_code": "P1"
+  },
+  {
+    "code": "111",
+    "name": "Jhapa",
+    "name_np": "झापा",
+    "province_code": "P1"
+  },
+  {
+    "code": "112",
+    "name": "Morang",
+    "name_np": "मोरंग",
+    "province_code": "P1"
+  },
+  {
+    "code": "113",
+    "name": "Sunsari",
+    "name_np": "सुनसरी",
+    "province_code": "P1"
+  },
+  {
+    "code": "114",
+    "name": "Udaypur",
+    "name_np": "उदयपुर",
+    "province_code": "P1"
+  },
+  {
+    "code": "201",
+    "name": "Saptari",
+    "name_np": "सप्तरी",
+    "province_code": "P2"
+  },
+  {
+    "code": "202",
+    "name": "Siraha",
+    "name_np": "सिराहा",
+    "province_code": "P2"
+  },
+  {
+    "code": "203",
+    "name": "Dhanusha",
+    "name_np": "धनुषा",
+    "province_code": "P2"
+  },
+  {
+    "code": "204",
+    "name": "Mahottari",
+    "name_np": "महोत्तरी",
+    "province_code": "P2"
+  },
+  {
+    "code": "205",
+    "name": "Sarlahi",
+    "name_np": "सर्लाही",
+    "province_code": "P2"
+  },
+  {
+    "code": "206",
+    "name": "Rautahat",
+    "name_np": "रौतहट",
+    "province_code": "P2"
+  },
+  {
+    "code": "207",
+    "name": "Bara",
+    "name_np": "वारा",
+    "province_code": "P2"
+  },
+  {
+    "code": "208",
+    "name": "Parsa",
+    "name_np": "पर्सा",
+    "province_code": "P2"
+  },
+  {
+    "code": "301",
+    "name": "Dolakha",
+    "name_np": "दोलखा",
+    "province_code": "P3"
+  },
+  {
+    "code": "302",
+    "name": "Sindhupalchowk",
+    "name_np": "सिन्धुपाल्चोक",
+    "province_code": "P3"
+  },
+  {
+    "code": "303",
+    "name": "Rasuwa",
+    "name_np": "रसुवा",
+    "province_code": "P3"
+  },
+  {
+    "code": "304",
+    "name": "Dhading",
+    "name_np": "धादिङ",
+    "province_code": "P3"
+  },
+  {
+    "code": "305",
+    "name": "Nuwakot",
+    "name_np": "नुवाकोट",
+    "province_code": "P3"
+  },
+  {
+    "code": "306",
+    "name": "Kathmandu",
+    "name_np": "काठमाण्डौ",
+    "province_code": "P3"
+  },
+  {
+    "code": "307",
+    "name": "Bhaktapur",
+    "name_np": "भक्तपुर",
+    "province_code": "P3"
+  },
+  {
+    "code": "308",
+    "name": "Lalitpur",
+    "name_np": "ललितपुर",
+    "province_code": "P3"
+  },
+  {
+    "code": "309",
+    "name": "Kavrepalanchowk",
+    "name_np": "काभ्रेपलान्चोक",
+    "province_code": "P3"
+  },
+  {
+    "code": "310",
+    "name": "Ramechhap",
+    "name_np": "रामेछाप",
+    "province_code": "P3"
+  },
+  {
+    "code": "311",
+    "name": "Sindhuli",
+    "name_np": "सिन्धुली",
+    "province_code": "P3"
+  },
+  {
+    "code": "312",
+    "name": "Makwanpur",
+    "name_np": "मकवानपुर",
+    "province_code": "P3"
+  },
+  {
+    "code": "313",
+    "name": "Chitwan",
+    "name_np": "चितवन",
+    "province_code": "P3"
+  },
+  {
+    "code": "401",
+    "name": "Gorkha",
+    "name_np": "गोरखा",
+    "province_code": "P4"
+  },
+  {
+    "code": "402",
+    "name": "Manang",
+    "name_np": "मनाङ",
+    "province_code": "P4"
+  },
+  {
+    "code": "403",
+    "name": "Mustang",
+    "name_np": "मुस्ताङ",
+    "province_code": "P4"
+  },
+  {
+    "code": "404",
+    "name": "Myagdi",
+    "name_np": "म्याग्दी",
+    "province_code": "P4"
+  },
+  {
+    "code": "405",
+    "name": "Kaski",
+    "name_np": "कास्की",
+    "province_code": "P4"
+  },
+  {
+    "code": "406",
+    "name": "Lamjung",
+    "name_np": "लमजुङ",
+    "province_code": "P4"
+  },
+  {
+    "code": "407",
+    "name": "Tanahun",
+    "name_np": "तनहुँ",
+    "province_code": "P4"
+  },
+  {
+    "code": "408",
+    "name": "Nawalparasi (east)",
+    "name_np": "नवलपरासी (बर्दघाट सुस्ता पूर्व)",
+    "province_code": "P4"
+  },
+  {
+    "code": "409",
+    "name": "Syangja",
+    "name_np": "स्याङजा",
+    "province_code": "P4"
+  },
+  {
+    "code": "410",
+    "name": "Parbat",
+    "name_np": "पर्वत",
+    "province_code": "P4"
+  },
+  {
+    "code": "411",
+    "name": "Baglung",
+    "name_np": "वाग्लुङ",
+    "province_code": "P4"
+  },
+  {
+    "code": "501",
+    "name": "Rukum (east)",
+    "name_np": "रुकुम (पूर्वी भाग)",
+    "province_code": "P5"
+  },
+  {
+    "code": "502",
+    "name": "Rolpa",
+    "name_np": "रोल्पा",
+    "province_code": "P5"
+  },
+  {
+    "code": "503",
+    "name": "Pyuthan",
+    "name_np": "प्यूठान",
+    "province_code": "P5"
+  },
+  {
+    "code": "504",
+    "name": "Gulmi",
+    "name_np": "गुल्मी",
+    "province_code": "P5"
+  },
+  {
+    "code": "505",
+    "name": "Arghakhanchi",
+    "name_np": "अर्घाखाँची",
+    "province_code": "P5"
+  },
+  {
+    "code": "506",
+    "name": "Palpa",
+    "name_np": "पाल्पा",
+    "province_code": "P5"
+  },
+  {
+    "code": "507",
+    "name": "Nawalparasi (west)",
+    "name_np": "नवलपरासी (बर्दघाट सुस्ता पश्चिम)",
+    "province_code": "P5"
+  },
+  {
+    "code": "508",
+    "name": "Rupandehi",
+    "name_np": "रुपन्देही",
+    "province_code": "P5"
+  },
+  {
+    "code": "509",
+    "name": "Kapilvastu",
+    "name_np": "कपिलबस्तु",
+    "province_code": "P5"
+  },
+  {
+    "code": "510",
+    "name": "Dang",
+    "name_np": "दाङ",
+    "province_code": "P5"
+  },
+  {
+    "code": "511",
+    "name": "Banke",
+    "name_np": "बाँके",
+    "province_code": "P5"
+  },
+  {
+    "code": "512",
+    "name": "Bardiya",
+    "name_np": "बर्दिया",
+    "province_code": "P5"
+  },
+  {
+    "code": "601",
+    "name": "Dolpa",
+    "name_np": "डोल्पा",
+    "province_code": "P6"
+  },
+  {
+    "code": "602",
+    "name": "Mugu",
+    "name_np": "मुगु",
+    "province_code": "P6"
+  },
+  {
+    "code": "603",
+    "name": "Humla",
+    "name_np": "हुम्ला",
+    "province_code": "P6"
+  },
+  {
+    "code": "604",
+    "name": "Jumla",
+    "name_np": "जुम्ला",
+    "province_code": "P6"
+  },
+  {
+    "code": "605",
+    "name": "Kalikot",
+    "name_np": "कालिकोट",
+    "province_code": "P6"
+  },
+  {
+    "code": "606",
+    "name": "Dailekh",
+    "name_np": "दैलेख",
+    "province_code": "P6"
+  },
+  {
+    "code": "607",
+    "name": "Jajarkot",
+    "name_np": "जाजरकोट",
+    "province_code": "P6"
+  },
+  {
+    "code": "608",
+    "name": "Rukum (west)",
+    "name_np": "रुकुम (पश्चिम भाग)",
+    "province_code": "P6"
+  },
+  {
+    "code": "609",
+    "name": "Salyan",
+    "name_np": "सल्यान",
+    "province_code": "P6"
+  },
+  {
+    "code": "610",
+    "name": "Surkhet",
+    "name_np": "सुर्खेत",
+    "province_code": "P6"
+  },
+  {
+    "code": "701",
+    "name": "Bajura",
+    "name_np": "बाजुरा",
+    "province_code": "P7"
+  },
+  {
+    "code": "702",
+    "name": "Bajhang",
+    "name_np": "बझाङ",
+    "province_code": "P7"
+  },
+  {
+    "code": "703",
+    "name": "Darchula",
+    "name_np": "दार्चुला",
+    "province_code": "P7"
+  },
+  {
+    "code": "704",
+    "name": "Baitadi",
+    "name_np": "बैतडी",
+    "province_code": "P7"
+  },
+  {
+    "code": "705",
+    "name": "Dadeldhura",
+    "name_np": "डडेलधुरा",
+    "province_code": "P7"
+  },
+  {
+    "code": "706",
+    "name": "Doti",
+    "name_np": "डोटी",
+    "province_code": "P7"
+  },
+  {
+    "code": "707",
+    "name": "Achham",
+    "name_np": "अछाम",
+    "province_code": "P7"
+  },
+  {
+    "code": "708",
+    "name": "Kailali",
+    "name_np": "कैलाली",
+    "province_code": "P7"
+  },
+  {
+    "code": "709",
+    "name": "Kanchanpur",
+    "name_np": "कञ्चनपुर",
+    "province_code": "P7"
+  }
+]

@@ -1,0 +1,6026 @@
+[
+  {
+    "code": "10109",
+    "name": "Sidingba",
+    "name_np": "सिदिङ्वा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "101"
+  },
+  {
+    "code": "10108",
+    "name": "Sirijangha",
+    "name_np": "सिरीजङ्घा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "101"
+  },
+  {
+    "code": "10107",
+    "name": "Pathivara Yangwarak",
+    "name_np": "पाथीभरा याङवरक",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "101"
+  },
+  {
+    "code": "10106",
+    "name": "Phungling",
+    "name_np": "फुङलिङ",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "101"
+  },
+  {
+    "code": "10105",
+    "name": "Aathraitribeni",
+    "name_np": "आठराई त्रिवेणी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "101"
+  },
+  {
+    "code": "10104",
+    "name": "Maiwakhola",
+    "name_np": "मैवाखोला",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "101"
+  },
+  {
+    "code": "10103",
+    "name": "Meringden",
+    "name_np": "मेरिङदेन",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "101"
+  },
+  {
+    "code": "10102",
+    "name": "Mikwakhola",
+    "name_np": "मिक्वाखोला",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "101"
+  },
+  {
+    "code": "10101",
+    "name": "Phaktanglung",
+    "name_np": "फक्ताङलुङ",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "101"
+  },
+  {
+    "code": "10210",
+    "name": "Dharmadevi",
+    "name_np": "धर्मदेवी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "102"
+  },
+  {
+    "code": "10209",
+    "name": "Madi",
+    "name_np": "मादी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "102"
+  },
+  {
+    "code": "10208",
+    "name": "Chainpur",
+    "name_np": "चैनपुर",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "102"
+  },
+  {
+    "code": "10207",
+    "name": "Panchkhapan",
+    "name_np": "पाँचखपन",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "102"
+  },
+  {
+    "code": "10206",
+    "name": "Khandbari",
+    "name_np": "खाँदवारी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "102"
+  },
+  {
+    "code": "10205",
+    "name": "Savapokhari",
+    "name_np": "सभापोखरी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "102"
+  },
+  {
+    "code": "10204",
+    "name": "Chichila",
+    "name_np": "चिचिला",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "102"
+  },
+  {
+    "code": "10203",
+    "name": "Silichong",
+    "name_np": "सिलीचोङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "102"
+  },
+  {
+    "code": "10202",
+    "name": "Makalu",
+    "name_np": "मकालु",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "102"
+  },
+  {
+    "code": "10201",
+    "name": "Bhotkhola",
+    "name_np": "भोटखोला",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "102"
+  },
+  {
+    "code": "10308",
+    "name": "Likhupike",
+    "name_np": "लिखु पिके",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "103"
+  },
+  {
+    "code": "10307",
+    "name": "Solududhkunda",
+    "name_np": "सोलुदुधकुण्ड",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "103"
+  },
+  {
+    "code": "10306",
+    "name": "Nechasalyan",
+    "name_np": "नेचासल्यान",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "103"
+  },
+  {
+    "code": "10305",
+    "name": "Thulung Dudhkoshi",
+    "name_np": "थुलुङ दुधकोशी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "103"
+  },
+  {
+    "code": "10304",
+    "name": "Mapya Dudhkoshi",
+    "name_np": "माप्य दुधकोशी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "103"
+  },
+  {
+    "code": "10303",
+    "name": "Sotang",
+    "name_np": "सोताङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "103"
+  },
+  {
+    "code": "10302",
+    "name": "Mahakulung",
+    "name_np": "माहाकुलुङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "103"
+  },
+  {
+    "code": "10301",
+    "name": "Khumbupasanglhamu",
+    "name_np": "खुम्वु पासाङल्हमु",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "103"
+  },
+  {
+    "code": "10408",
+    "name": "Manebhanjyang",
+    "name_np": "मानेभञ्याङ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "104"
+  },
+  {
+    "code": "10407",
+    "name": "Sunkoshi",
+    "name_np": "सुनकोशी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "104"
+  },
+  {
+    "code": "10406",
+    "name": "Champadevi",
+    "name_np": "चम्पादेवी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "104"
+  },
+  {
+    "code": "10405",
+    "name": "Likhu",
+    "name_np": "लिखु",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "104"
+  },
+  {
+    "code": "10404",
+    "name": "Khijidemba",
+    "name_np": "खिजिदेम्बा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "104"
+  },
+  {
+    "code": "10403",
+    "name": "Molung",
+    "name_np": "मोलुङ",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "104"
+  },
+  {
+    "code": "10402",
+    "name": "Siddhicharan",
+    "name_np": "सिद्दिचरण",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "104"
+  },
+  {
+    "code": "10401",
+    "name": "Chishankhugadhi",
+    "name_np": "चिशंखुगढी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "104"
+  },
+  {
+    "code": "10510",
+    "name": "Barahapokhari",
+    "name_np": "वराहपोखरी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "105"
+  },
+  {
+    "code": "10509",
+    "name": "Jantedhunga",
+    "name_np": "जन्तेढुंगा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "105"
+  },
+  {
+    "code": "10508",
+    "name": "Khotehang",
+    "name_np": "खोटेहाङ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "105"
+  },
+  {
+    "code": "10507",
+    "name": "Diprung Chuichumma",
+    "name_np": "दिप्रुङ चुइचुम्मा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "105"
+  },
+  {
+    "code": "10506",
+    "name": "Sakela",
+    "name_np": "साकेला",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "105"
+  },
+  {
+    "code": "10505",
+    "name": "Diktel Rupakot Majhuwagadhi",
+    "name_np": "दिक्तेल रुपाकोट",
+    "type": "municipality",
+    "total_wards": 15,
+    "district_code": "105"
+  },
+  {
+    "code": "10504",
+    "name": "Halesituwachung",
+    "name_np": "हलेसी तुवाचुङ",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "105"
+  },
+  {
+    "code": "10503",
+    "name": "Rawa Besi",
+    "name_np": "रावा बेसी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "105"
+  },
+  {
+    "code": "10502",
+    "name": "Aiselukharka",
+    "name_np": "ऐसेलुखर्क",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "105"
+  },
+  {
+    "code": "10501",
+    "name": "Kepilasgadhi",
+    "name_np": "केपिलासगढी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "105"
+  },
+  {
+    "code": "10609",
+    "name": "Aamchowk",
+    "name_np": "आमचोक",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "106"
+  },
+  {
+    "code": "10608",
+    "name": "Hatuwagadhi",
+    "name_np": "हतुवागढी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "106"
+  },
+  {
+    "code": "10607",
+    "name": "Ramprasadrai",
+    "name_np": "रामप्रसाद राई",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "106"
+  },
+  {
+    "code": "10606",
+    "name": "Pauwadungma",
+    "name_np": "पौवादुङमा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "106"
+  },
+  {
+    "code": "10605",
+    "name": "Arun",
+    "name_np": "अरुण",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "106"
+  },
+  {
+    "code": "10604",
+    "name": "Bhojpur",
+    "name_np": "भोजपुर",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "106"
+  },
+  {
+    "code": "10603",
+    "name": "Temkemaiyum",
+    "name_np": "टेम्केमैयुङ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "106"
+  },
+  {
+    "code": "10602",
+    "name": "Salpasilichho",
+    "name_np": "साल्पासिलिछो",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "106"
+  },
+  {
+    "code": "10601",
+    "name": "Shadananda",
+    "name_np": "षडानन्द",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "106"
+  },
+  {
+    "code": "10707",
+    "name": "Choubise",
+    "name_np": "चौविसे",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "107"
+  },
+  {
+    "code": "10706",
+    "name": "Sangurigadhi",
+    "name_np": "साँगुरीगढी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "107"
+  },
+  {
+    "code": "10705",
+    "name": "Shahidbhumi",
+    "name_np": "सहिदभूमि",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "107"
+  },
+  {
+    "code": "10704",
+    "name": "Dhankuta",
+    "name_np": "धनकुटा",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "107"
+  },
+  {
+    "code": "10703",
+    "name": "Chhatharjorpati",
+    "name_np": "छथर जोरपाटी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "107"
+  },
+  {
+    "code": "10702",
+    "name": "Pakhribas",
+    "name_np": "पाख्रिबास",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "107"
+  },
+  {
+    "code": "10701",
+    "name": "Mahalaxmi",
+    "name_np": "महालक्ष्मी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "107"
+  },
+  {
+    "code": "10806",
+    "name": "Chhathar",
+    "name_np": "छथर",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "108"
+  },
+  {
+    "code": "10805",
+    "name": "Laligurans",
+    "name_np": "लालीगुराँस",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "108"
+  },
+  {
+    "code": "10804",
+    "name": "Myanglung",
+    "name_np": "म्याङलुङ",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "108"
+  },
+  {
+    "code": "10803",
+    "name": "Menchhayayem",
+    "name_np": "मेन्छयायेम",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "108"
+  },
+  {
+    "code": "10802",
+    "name": "Phedap",
+    "name_np": "फेदाप",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "108"
+  },
+  {
+    "code": "10801",
+    "name": "Aathrai",
+    "name_np": "आठराई",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "108"
+  },
+  {
+    "code": "10908",
+    "name": "Miklajung",
+    "name_np": "मिक्लाजुङ",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "109"
+  },
+  {
+    "code": "10907",
+    "name": "Tumwewa",
+    "name_np": "तुम्बेवा",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "109"
+  },
+  {
+    "code": "10906",
+    "name": "Kummayak",
+    "name_np": "कुम्मायक",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "109"
+  },
+  {
+    "code": "10905",
+    "name": "Phalgunanda",
+    "name_np": "फाल्गुनन्द",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "109"
+  },
+  {
+    "code": "10904",
+    "name": "Phidim",
+    "name_np": "फिदिम",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "109"
+  },
+  {
+    "code": "10903",
+    "name": "Phalelung",
+    "name_np": "फालेलुंग",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "109"
+  },
+  {
+    "code": "10902",
+    "name": "Hilihang",
+    "name_np": "हिलिहाङ",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "109"
+  },
+  {
+    "code": "10901",
+    "name": "Yangwarak",
+    "name_np": "याङवरक",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "109"
+  },
+  {
+    "code": "11010",
+    "name": "Rong",
+    "name_np": "रोङ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "110"
+  },
+  {
+    "code": "11009",
+    "name": "Suryodaya",
+    "name_np": "सूर्योदय",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "110"
+  },
+  {
+    "code": "11008",
+    "name": "Mai",
+    "name_np": "माई",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "110"
+  },
+  {
+    "code": "11007",
+    "name": "Chulachuli",
+    "name_np": "चुलाचुली",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "110"
+  },
+  {
+    "code": "11006",
+    "name": "Mansebung",
+    "name_np": "माङसेबुङ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "110"
+  },
+  {
+    "code": "11005",
+    "name": "Phakphokthum",
+    "name_np": "फाकफोकथुम",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "110"
+  },
+  {
+    "code": "11004",
+    "name": "Deumai",
+    "name_np": "देउमाई",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "110"
+  },
+  {
+    "code": "11003",
+    "name": "Ilam",
+    "name_np": "ईलाम",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "110"
+  },
+  {
+    "code": "11002",
+    "name": "Sandakpur",
+    "name_np": "सन्दकपुर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "110"
+  },
+  {
+    "code": "11001",
+    "name": "Maijogmai",
+    "name_np": "माईजोगमाई",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "110"
+  },
+  {
+    "code": "11115",
+    "name": "Kachankawal",
+    "name_np": "कचनकवल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "111"
+  },
+  {
+    "code": "11114",
+    "name": "Bhadrapur",
+    "name_np": "भद्रपुर",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "111"
+  },
+  {
+    "code": "11113",
+    "name": "Haldibari",
+    "name_np": "हल्दिवारी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "111"
+  },
+  {
+    "code": "11112",
+    "name": "Birtamod",
+    "name_np": "विर्तामोड",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "111"
+  },
+  {
+    "code": "11111",
+    "name": "Bahradashi",
+    "name_np": "बाह्रदशी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "111"
+  },
+  {
+    "code": "11110",
+    "name": "Jhapa",
+    "name_np": "झापा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "111"
+  },
+  {
+    "code": "11109",
+    "name": "Gaurigunj",
+    "name_np": "गौरीगंज",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "111"
+  },
+  {
+    "code": "11108",
+    "name": "Gauradaha",
+    "name_np": "गौरादह",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "111"
+  },
+  {
+    "code": "11107",
+    "name": "Damak",
+    "name_np": "दमक",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "111"
+  },
+  {
+    "code": "11106",
+    "name": "Kamal",
+    "name_np": "कमल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "111"
+  },
+  {
+    "code": "11105",
+    "name": "Shivasatakshi",
+    "name_np": "शिवशताक्षी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "111"
+  },
+  {
+    "code": "11104",
+    "name": "Kankai",
+    "name_np": "कन्काई",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "111"
+  },
+  {
+    "code": "11103",
+    "name": "Arjundhara",
+    "name_np": "अर्जुनधारा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "111"
+  },
+  {
+    "code": "11102",
+    "name": "Buddhashanti",
+    "name_np": "बुद्धशान्ति",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "111"
+  },
+  {
+    "code": "11101",
+    "name": "Mechinagar",
+    "name_np": "मेचीनगर",
+    "type": "municipality",
+    "total_wards": 15,
+    "district_code": "111"
+  },
+  {
+    "code": "11217",
+    "name": "Jahada",
+    "name_np": "जहदा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "112"
+  },
+  {
+    "code": "11216",
+    "name": "Dhanapalthan",
+    "name_np": "धनपालथान",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "112"
+  },
+  {
+    "code": "11215",
+    "name": "Katahari",
+    "name_np": "कटहरी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "112"
+  },
+  {
+    "code": "11214",
+    "name": "Biratnagar",
+    "name_np": "विराटनगर महा",
+    "type": "metropolitan",
+    "total_wards": 19,
+    "district_code": "112"
+  },
+  {
+    "code": "11213",
+    "name": "Budhiganga",
+    "name_np": "बुढीगंगा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "112"
+  },
+  {
+    "code": "11212",
+    "name": "Gramthan",
+    "name_np": "ग्रामथान",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "112"
+  },
+  {
+    "code": "11211",
+    "name": "Rangeli",
+    "name_np": "रंगेली",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "112"
+  },
+  {
+    "code": "11210",
+    "name": "Sunawarshi",
+    "name_np": "सुनवर्षि",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "112"
+  },
+  {
+    "code": "11209",
+    "name": "Ratuwamai",
+    "name_np": "रतुवामाई",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "112"
+  },
+  {
+    "code": "11208",
+    "name": "Urlabari",
+    "name_np": "उर्लावारी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "112"
+  },
+  {
+    "code": "11207",
+    "name": "Patharisanishchare",
+    "name_np": "पथरी शनिश्चरे",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "112"
+  },
+  {
+    "code": "11206",
+    "name": "Kanepokhari",
+    "name_np": "कानेपोखरी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "112"
+  },
+  {
+    "code": "11205",
+    "name": "Belbari",
+    "name_np": "बेलवारी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "112"
+  },
+  {
+    "code": "11204",
+    "name": "Sundarharaicha",
+    "name_np": "सुन्दरहरैचा",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "112"
+  },
+  {
+    "code": "11203",
+    "name": "Kerabari",
+    "name_np": "केरावारी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "112"
+  },
+  {
+    "code": "11202",
+    "name": "Letang",
+    "name_np": "लेटाङ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "112"
+  },
+  {
+    "code": "11201",
+    "name": "Miklajung",
+    "name_np": "मिक्लाजुङ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "112"
+  },
+  {
+    "code": "11312",
+    "name": "Barju",
+    "name_np": "बर्जु",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "113"
+  },
+  {
+    "code": "11311",
+    "name": "Dewanganj",
+    "name_np": "देवानगञ्ज",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "113"
+  },
+  {
+    "code": "11310",
+    "name": "Harinagar",
+    "name_np": "हरिनगर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "113"
+  },
+  {
+    "code": "11309",
+    "name": "Inaruwa",
+    "name_np": "ईनरुवा",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "113"
+  },
+  {
+    "code": "11308",
+    "name": "Gadhi",
+    "name_np": "गढी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "113"
+  },
+  {
+    "code": "11307",
+    "name": "Duhabi",
+    "name_np": "दुहवी",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "113"
+  },
+  {
+    "code": "11306",
+    "name": "Itahari",
+    "name_np": "ईटहरी उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 20,
+    "district_code": "113"
+  },
+  {
+    "code": "11305",
+    "name": "Ramdhuni",
+    "name_np": "रामधुनी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "113"
+  },
+  {
+    "code": "11304",
+    "name": "Bhokraha Narsingh",
+    "name_np": "भोक्राहा नरसिंह",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "113"
+  },
+  {
+    "code": "11303",
+    "name": "Koshi",
+    "name_np": "कोशी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "113"
+  },
+  {
+    "code": "11302",
+    "name": "Barahachhetra",
+    "name_np": "बराहक्षेत्र",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "113"
+  },
+  {
+    "code": "11301",
+    "name": "Dharan",
+    "name_np": "धरान उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 20,
+    "district_code": "113"
+  },
+  {
+    "code": "11408",
+    "name": "Udayapurgadhi",
+    "name_np": "उदयपुरगढी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "114"
+  },
+  {
+    "code": "11407",
+    "name": "Katari",
+    "name_np": "कटारी",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "114"
+  },
+  {
+    "code": "11406",
+    "name": "Tapli",
+    "name_np": "ताप्ली",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "114"
+  },
+  {
+    "code": "11405",
+    "name": "Limchungbung",
+    "name_np": "लिम्चुङ्बुङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "114"
+  },
+  {
+    "code": "11404",
+    "name": "Rautamai",
+    "name_np": "रौतामाई",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "114"
+  },
+  {
+    "code": "11403",
+    "name": "Triyuga",
+    "name_np": "त्रियुगा",
+    "type": "municipality",
+    "total_wards": 16,
+    "district_code": "114"
+  },
+  {
+    "code": "11402",
+    "name": "Chaudandigadhi",
+    "name_np": "चौदण्डीगढी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "114"
+  },
+  {
+    "code": "11401",
+    "name": "Belaka",
+    "name_np": "वेलका",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "114"
+  },
+  {
+    "code": "20118",
+    "name": "Chhinnamasta",
+    "name_np": "छिन्नमस्ता",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "201"
+  },
+  {
+    "code": "20117",
+    "name": "Tilathikoiladi",
+    "name_np": "तिलाठी कोईलाडी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "201"
+  },
+  {
+    "code": "20116",
+    "name": "Hanumannagarkankalini",
+    "name_np": "हनुमाननगर कङ्‌कालिनी",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "201"
+  },
+  {
+    "code": "20115",
+    "name": "Tirahut",
+    "name_np": "तिरहुत",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "201"
+  },
+  {
+    "code": "20114",
+    "name": "Mahadeva",
+    "name_np": "महादेवा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "201"
+  },
+  {
+    "code": "20113",
+    "name": "Rajbiraj",
+    "name_np": "राजविराज",
+    "type": "municipality",
+    "total_wards": 16,
+    "district_code": "201"
+  },
+  {
+    "code": "20112",
+    "name": "Bishnupur",
+    "name_np": "बिष्णुपुर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "201"
+  },
+  {
+    "code": "20111",
+    "name": "Rajgadh",
+    "name_np": "राजगढ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "201"
+  },
+  {
+    "code": "20110",
+    "name": "Dakneshwori",
+    "name_np": "डाक्नेश्वरी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "201"
+  },
+  {
+    "code": "20109",
+    "name": "Bodebarsain",
+    "name_np": "बोदेबरसाईन",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "201"
+  },
+  {
+    "code": "20108",
+    "name": "Balanbihul",
+    "name_np": "बलान-बिहुल",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "201"
+  },
+  {
+    "code": "20107",
+    "name": "Surunga",
+    "name_np": "सुरुङ्‍गा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "201"
+  },
+  {
+    "code": "20106",
+    "name": "Khadak",
+    "name_np": "खडक",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "201"
+  },
+  {
+    "code": "20105",
+    "name": "Shambhunath",
+    "name_np": "शम्भुनाथ",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "201"
+  },
+  {
+    "code": "20104",
+    "name": "Rupani",
+    "name_np": "रुपनी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "201"
+  },
+  {
+    "code": "20103",
+    "name": "Agnisairkrishnasawaran",
+    "name_np": "अग्निसाइर कृष्णासवरन",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "201"
+  },
+  {
+    "code": "20102",
+    "name": "Kanchanrup",
+    "name_np": "कञ्चनरुप",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "201"
+  },
+  {
+    "code": "20101",
+    "name": "Saptakoshi",
+    "name_np": "सप्तकोशी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "201"
+  },
+  {
+    "code": "20217",
+    "name": "Siraha",
+    "name_np": "सिरहा",
+    "type": "municipality",
+    "total_wards": 22,
+    "district_code": "202"
+  },
+  {
+    "code": "20216",
+    "name": "Aurahi",
+    "name_np": "औरही",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20215",
+    "name": "Bariyapatti",
+    "name_np": "बरियारपट्टी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20214",
+    "name": "Nawarajpur",
+    "name_np": "नवराजपुर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20213",
+    "name": "Bhagwanpur",
+    "name_np": "भगवानपुर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20212",
+    "name": "Sakhuwanankarkatti",
+    "name_np": "सखुवानान्कारकट्टी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20211",
+    "name": "Laxmipurpatari",
+    "name_np": "लक्ष्मीपुर पतारी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "202"
+  },
+  {
+    "code": "20210",
+    "name": "Sukhipur",
+    "name_np": "सुखीपुर",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "202"
+  },
+  {
+    "code": "20209",
+    "name": "Anarma",
+    "name_np": "अर्नमा",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20208",
+    "name": "Bishnupur",
+    "name_np": "विष्णुपुर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20207",
+    "name": "Naraha",
+    "name_np": "नरहा",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "202"
+  },
+  {
+    "code": "20206",
+    "name": "Kalyanpur",
+    "name_np": "कल्याणपुर",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "202"
+  },
+  {
+    "code": "20205",
+    "name": "Karjanha",
+    "name_np": "कर्जन्हा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "202"
+  },
+  {
+    "code": "20204",
+    "name": "Mirchaiya",
+    "name_np": "मिर्चैयाँ",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "202"
+  },
+  {
+    "code": "20203",
+    "name": "Golbazar",
+    "name_np": "गोलबजार",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "202"
+  },
+  {
+    "code": "20202",
+    "name": "Dhangadhimai",
+    "name_np": "धनगढीमाई",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "202"
+  },
+  {
+    "code": "20201",
+    "name": "Lahan",
+    "name_np": "लहान",
+    "type": "municipality",
+    "total_wards": 24,
+    "district_code": "202"
+  },
+  {
+    "code": "20318",
+    "name": "Mukhiyapattimusaharmiya",
+    "name_np": "मुखियापट्टी मुसहरमिया",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "203"
+  },
+  {
+    "code": "20317",
+    "name": "Nagrain",
+    "name_np": "नगराइन",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "203"
+  },
+  {
+    "code": "20316",
+    "name": "Dhanauji",
+    "name_np": "धनौजी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "203"
+  },
+  {
+    "code": "20315",
+    "name": "Janakpurdham",
+    "name_np": "जनकपुरधाम उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 25,
+    "district_code": "203"
+  },
+  {
+    "code": "20314",
+    "name": "Aurahi",
+    "name_np": "औरही",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "203"
+  },
+  {
+    "code": "20313",
+    "name": "Bideha",
+    "name_np": "विदेह",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "203"
+  },
+  {
+    "code": "20312",
+    "name": "Janaknandini",
+    "name_np": "जनकनन्दिनी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "203"
+  },
+  {
+    "code": "20311",
+    "name": "Kamala",
+    "name_np": "कमला",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "203"
+  },
+  {
+    "code": "20310",
+    "name": "Shahidnagar",
+    "name_np": "शहीदनगर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "203"
+  },
+  {
+    "code": "20309",
+    "name": "Sabaila",
+    "name_np": "सबैला",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "203"
+  },
+  {
+    "code": "20308",
+    "name": "Hansapur",
+    "name_np": "हंसपुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "203"
+  },
+  {
+    "code": "20307",
+    "name": "Mithilabihari",
+    "name_np": "मिथिला बिहारी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "203"
+  },
+  {
+    "code": "20306",
+    "name": "Laxminiya",
+    "name_np": "लक्ष्मीनिया",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "203"
+  },
+  {
+    "code": "20305",
+    "name": "Kshireshwornath",
+    "name_np": "क्षिरेश्वरनाथ",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "203"
+  },
+  {
+    "code": "20304",
+    "name": "Bateshwor",
+    "name_np": "बटेश्वर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "203"
+  },
+  {
+    "code": "20303",
+    "name": "Mithila",
+    "name_np": "मिथिला",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "203"
+  },
+  {
+    "code": "20302",
+    "name": "Dhanushadham",
+    "name_np": "धनुषाधाम",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "203"
+  },
+  {
+    "code": "20301",
+    "name": "Ganeshmancharnath",
+    "name_np": "गणेशमान चारनाथ",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "203"
+  },
+  {
+    "code": "20415",
+    "name": "Jaleshwor",
+    "name_np": "जलेश्वर",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "204"
+  },
+  {
+    "code": "20414",
+    "name": "Matihani",
+    "name_np": "मटिहानी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "204"
+  },
+  {
+    "code": "20413",
+    "name": "Pipra",
+    "name_np": "पिपरा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "204"
+  },
+  {
+    "code": "20412",
+    "name": "Mahottari",
+    "name_np": "महोत्तरी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "204"
+  },
+  {
+    "code": "20411",
+    "name": "Ekdara",
+    "name_np": "एकडारा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "204"
+  },
+  {
+    "code": "20410",
+    "name": "Manrashiswa",
+    "name_np": "मनरा शिसवा",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "204"
+  },
+  {
+    "code": "20409",
+    "name": "Samsi",
+    "name_np": "साम्सी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "204"
+  },
+  {
+    "code": "20408",
+    "name": "Ramgopalpur",
+    "name_np": "रामगोपालपुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "204"
+  },
+  {
+    "code": "20407",
+    "name": "Balwa",
+    "name_np": "बलवा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "204"
+  },
+  {
+    "code": "20406",
+    "name": "Loharpatti",
+    "name_np": "लोहरपट्टी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "204"
+  },
+  {
+    "code": "20405",
+    "name": "Bhagaha",
+    "name_np": "भँगाहा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "204"
+  },
+  {
+    "code": "20404",
+    "name": "Aurahi",
+    "name_np": "औरही",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "204"
+  },
+  {
+    "code": "20403",
+    "name": "Sonma",
+    "name_np": "सोनमा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "204"
+  },
+  {
+    "code": "20402",
+    "name": "Gaushala",
+    "name_np": "गौशाला",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "204"
+  },
+  {
+    "code": "20401",
+    "name": "Bardibas",
+    "name_np": "बर्दिबास",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "204"
+  },
+  {
+    "code": "20520",
+    "name": "Malangwa",
+    "name_np": "मलंगवा",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "205"
+  },
+  {
+    "code": "20519",
+    "name": "Kaudena",
+    "name_np": "कौडेना",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "205"
+  },
+  {
+    "code": "20518",
+    "name": "Bishnu",
+    "name_np": "विष्णु",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "205"
+  },
+  {
+    "code": "20517",
+    "name": "Godaita",
+    "name_np": "गोडैटा",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "205"
+  },
+  {
+    "code": "20516",
+    "name": "Balra",
+    "name_np": "बलरा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "205"
+  },
+  {
+    "code": "20515",
+    "name": "Ramnagar",
+    "name_np": "रामनगर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "205"
+  },
+  {
+    "code": "20514",
+    "name": "Dhankaul",
+    "name_np": "धनकौल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "205"
+  },
+  {
+    "code": "20513",
+    "name": "Basbariya",
+    "name_np": "बसबरीया",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "205"
+  },
+  {
+    "code": "20512",
+    "name": "Chakraghatta",
+    "name_np": "चक्रघट्टा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "205"
+  },
+  {
+    "code": "20511",
+    "name": "Kawilasi",
+    "name_np": "कविलासी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "205"
+  },
+  {
+    "code": "20510",
+    "name": "Chandranagar",
+    "name_np": "चन्द्रनगर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "205"
+  },
+  {
+    "code": "20509",
+    "name": "Brahmapuri",
+    "name_np": "ब्रह्मपुरी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "205"
+  },
+  {
+    "code": "20508",
+    "name": "Parsa",
+    "name_np": "पर्सा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "205"
+  },
+  {
+    "code": "20507",
+    "name": "Haripurwa",
+    "name_np": "हरिपुर्वा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "205"
+  },
+  {
+    "code": "20506",
+    "name": "Ishworpur",
+    "name_np": "ईश्वरपुर",
+    "type": "municipality",
+    "total_wards": 15,
+    "district_code": "205"
+  },
+  {
+    "code": "20505",
+    "name": "Haripur",
+    "name_np": "हरिपुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "205"
+  },
+  {
+    "code": "20504",
+    "name": "Barhathwa",
+    "name_np": "बरहथवा",
+    "type": "municipality",
+    "total_wards": 18,
+    "district_code": "205"
+  },
+  {
+    "code": "20503",
+    "name": "Bagmati",
+    "name_np": "बागमती",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "205"
+  },
+  {
+    "code": "20502",
+    "name": "Harion",
+    "name_np": "हरिवन",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "205"
+  },
+  {
+    "code": "20501",
+    "name": "Lalbandi",
+    "name_np": "लालबन्दी",
+    "type": "municipality",
+    "total_wards": 17,
+    "district_code": "205"
+  },
+  {
+    "code": "20618",
+    "name": "Ishnath",
+    "name_np": "ईशनाथ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20617",
+    "name": "Gaur",
+    "name_np": "गौर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20616",
+    "name": "Rajdevi",
+    "name_np": "राजदेवी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20615",
+    "name": "Durgabhagawati",
+    "name_np": "दुर्गा भगवती",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "206"
+  },
+  {
+    "code": "20614",
+    "name": "Yamunamai",
+    "name_np": "यमुनामाई",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "206"
+  },
+  {
+    "code": "20613",
+    "name": "Rajpur",
+    "name_np": "राजपुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20612",
+    "name": "Paroha",
+    "name_np": "परोहा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20611",
+    "name": "Baudhimai",
+    "name_np": "बौधीमाई",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20610",
+    "name": "Maulapur",
+    "name_np": "मौलापुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20609",
+    "name": "Dewahigonahi",
+    "name_np": "देवाही गोनाही",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20608",
+    "name": "Garuda",
+    "name_np": "गरुडा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20607",
+    "name": "Madhavnarayan",
+    "name_np": "माधव नारायण",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20606",
+    "name": "Gadhimai",
+    "name_np": "गढीमाई",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20605",
+    "name": "Brindawan",
+    "name_np": "बृन्दावन",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20604",
+    "name": "Katahariya",
+    "name_np": "कटहरिया",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20603",
+    "name": "Phatuwabijaypur",
+    "name_np": "फतुवाबिजयपुर",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "206"
+  },
+  {
+    "code": "20602",
+    "name": "Gujara",
+    "name_np": "गुजरा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "206"
+  },
+  {
+    "code": "20601",
+    "name": "Chandrapur",
+    "name_np": "चन्द्रपुर",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "206"
+  },
+  {
+    "code": "20716",
+    "name": "Suwarna",
+    "name_np": "सुवर्ण",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "207"
+  },
+  {
+    "code": "20715",
+    "name": "Devtal",
+    "name_np": "देवताल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "207"
+  },
+  {
+    "code": "20714",
+    "name": "Mahagadhimai",
+    "name_np": "महागढीमाई",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "207"
+  },
+  {
+    "code": "20713",
+    "name": "Pachrauta",
+    "name_np": "पचरौता",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "207"
+  },
+  {
+    "code": "20712",
+    "name": "Simraungadh",
+    "name_np": "सिम्रौनगढ",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "207"
+  },
+  {
+    "code": "20711",
+    "name": "Aadarshakotwal",
+    "name_np": "आदर्श कोटवाल",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "207"
+  },
+  {
+    "code": "20710",
+    "name": "Baragadhi",
+    "name_np": "बारागढी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "207"
+  },
+  {
+    "code": "20709",
+    "name": "Karaiyamai",
+    "name_np": "करैयामाई",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "207"
+  },
+  {
+    "code": "20708",
+    "name": "Kalaiya",
+    "name_np": "कलैया उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 27,
+    "district_code": "207"
+  },
+  {
+    "code": "20707",
+    "name": "Pheta",
+    "name_np": "फेटा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "207"
+  },
+  {
+    "code": "20706",
+    "name": "Bishrampur",
+    "name_np": "विश्रामपुर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "207"
+  },
+  {
+    "code": "20705",
+    "name": "Prasauni",
+    "name_np": "प्रसौनी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "207"
+  },
+  {
+    "code": "20704",
+    "name": "Parwanipur",
+    "name_np": "परवानीपुर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "207"
+  },
+  {
+    "code": "20703",
+    "name": "Jeetpursimara",
+    "name_np": "जीतपुर सिमरा उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 24,
+    "district_code": "207"
+  },
+  {
+    "code": "20702",
+    "name": "Kolhabi",
+    "name_np": "कोल्हवी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "207"
+  },
+  {
+    "code": "20701",
+    "name": "Nijgadh",
+    "name_np": "निजगढ",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "207"
+  },
+  {
+    "code": "20814",
+    "name": "Bindabasini",
+    "name_np": "बिन्दबासिनी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "20813",
+    "name": "Pakahamainpur",
+    "name_np": "पकाहा मैनपुर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "20812",
+    "name": "Chhipaharmai",
+    "name_np": "छिपहरमाई",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "20811",
+    "name": "Dhobini",
+    "name_np": "धोबीनी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "20810",
+    "name": "Kalikamai",
+    "name_np": "कालिकामाई",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "20809",
+    "name": "Pokhariya",
+    "name_np": "पोखरिया",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "208"
+  },
+  {
+    "code": "20808",
+    "name": "Bahudarmai",
+    "name_np": "बहुदरमाई",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "208"
+  },
+  {
+    "code": "20807",
+    "name": "Birgunj",
+    "name_np": "बिरगंज महा",
+    "type": "metropolitan",
+    "total_wards": 32,
+    "district_code": "208"
+  },
+  {
+    "code": "20806",
+    "name": "Parsagadhi",
+    "name_np": "पर्सागढी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "208"
+  },
+  {
+    "code": "20805",
+    "name": "Sakhuwaprasauni",
+    "name_np": "सखुवा प्रसौनी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "208"
+  },
+  {
+    "code": "20804",
+    "name": "Paterwasugauli",
+    "name_np": "पटेर्वा सुगौली",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "20803",
+    "name": "Jagarnathpur",
+    "name_np": "जगरनाथपुर",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "208"
+  },
+  {
+    "code": "20802",
+    "name": "Jirabhawani",
+    "name_np": "जिरा भवानी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "20801",
+    "name": "Thori",
+    "name_np": "ठोरी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "208"
+  },
+  {
+    "code": "30109",
+    "name": "Bhimeshwor",
+    "name_np": "भिमेश्वर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "301"
+  },
+  {
+    "code": "30108",
+    "name": "Shailung",
+    "name_np": "शैलुङ्ग",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "301"
+  },
+  {
+    "code": "30107",
+    "name": "Melung",
+    "name_np": "मेलुङ्ग",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "301"
+  },
+  {
+    "code": "30106",
+    "name": "Tamakoshi",
+    "name_np": "तामाकोशी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "301"
+  },
+  {
+    "code": "30105",
+    "name": "Jiri",
+    "name_np": "जिरी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "301"
+  },
+  {
+    "code": "30104",
+    "name": "Baiteshwor",
+    "name_np": "वैतेश्वर",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "301"
+  },
+  {
+    "code": "30103",
+    "name": "Kalinchowk",
+    "name_np": "कालिन्चोक",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "301"
+  },
+  {
+    "code": "30102",
+    "name": "Bigu",
+    "name_np": "विगु",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "301"
+  },
+  {
+    "code": "30101",
+    "name": "Gaurishankar",
+    "name_np": "गौरीशङ्कर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "301"
+  },
+  {
+    "code": "30212",
+    "name": "Sunkoshi",
+    "name_np": "सुनकोशी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "302"
+  },
+  {
+    "code": "30211",
+    "name": "Lisankhupakhar",
+    "name_np": "लिसङ्खु पाखर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "302"
+  },
+  {
+    "code": "30210",
+    "name": "Tripurasundari",
+    "name_np": "त्रिपुरासुन्दरी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "302"
+  },
+  {
+    "code": "30209",
+    "name": "Bahrabise",
+    "name_np": "बाह्रविसे",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "302"
+  },
+  {
+    "code": "30208",
+    "name": "Balephi",
+    "name_np": "बलेफी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "302"
+  },
+  {
+    "code": "30207",
+    "name": "Chautarasangachowkgadhi",
+    "name_np": "चौतारा साँगाचोकगढी",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "302"
+  },
+  {
+    "code": "30206",
+    "name": "Indrawati",
+    "name_np": "ईन्द्रावती",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "302"
+  },
+  {
+    "code": "30205",
+    "name": "Melamchi",
+    "name_np": "मेलम्ची",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "302"
+  },
+  {
+    "code": "30204",
+    "name": "Helambu",
+    "name_np": "हेलम्बु",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "302"
+  },
+  {
+    "code": "30203",
+    "name": "Panchpokharithangpal",
+    "name_np": "पाँचपोखरी थाङपाल",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "302"
+  },
+  {
+    "code": "30202",
+    "name": "Jugal",
+    "name_np": "जुगल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "302"
+  },
+  {
+    "code": "30201",
+    "name": "Bhotekoshi",
+    "name_np": "भोटेकोशी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "302"
+  },
+  {
+    "code": "30305",
+    "name": "Naukunda",
+    "name_np": "नौकुण्ड",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "303"
+  },
+  {
+    "code": "30304",
+    "name": "Kalika",
+    "name_np": "कालिका",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "303"
+  },
+  {
+    "code": "30303",
+    "name": "Uttargaya",
+    "name_np": "उत्तरगया",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "303"
+  },
+  {
+    "code": "30302",
+    "name": "Aamachhodingmo",
+    "name_np": "आमाछोदिङमो",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "303"
+  },
+  {
+    "code": "30301",
+    "name": "Gosaikunda",
+    "name_np": "गोसाईकुण्ड",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "303"
+  },
+  {
+    "code": "30413",
+    "name": "Dhunibeshi",
+    "name_np": "धुनीबेंशी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "304"
+  },
+  {
+    "code": "30412",
+    "name": "Thakre",
+    "name_np": "थाक्रे",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "304"
+  },
+  {
+    "code": "30411",
+    "name": "Galchhi",
+    "name_np": "गल्छी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "304"
+  },
+  {
+    "code": "30410",
+    "name": "Gajuri",
+    "name_np": "गजुरी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "304"
+  },
+  {
+    "code": "30409",
+    "name": "Benighatrorang",
+    "name_np": "बेनीघाट रोराङ्ग",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "304"
+  },
+  {
+    "code": "30408",
+    "name": "Siddhalek",
+    "name_np": "सिद्धलेक",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "304"
+  },
+  {
+    "code": "30407",
+    "name": "Jwalamukhi",
+    "name_np": "ज्वालामूखी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "304"
+  },
+  {
+    "code": "30406",
+    "name": "Neelakantha",
+    "name_np": "निलकण्ठ",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "304"
+  },
+  {
+    "code": "30405",
+    "name": "Netrawati Dabjong",
+    "name_np": "नेत्रावती डबजोङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "304"
+  },
+  {
+    "code": "30404",
+    "name": "Tripurasundari",
+    "name_np": "त्रिपुरासुन्दरी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "304"
+  },
+  {
+    "code": "30403",
+    "name": "Gangajamuna",
+    "name_np": "गङ्गाजमुना",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "304"
+  },
+  {
+    "code": "30402",
+    "name": "Khaniyabas",
+    "name_np": "खनियाबास",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "304"
+  },
+  {
+    "code": "30401",
+    "name": "Rubivalley",
+    "name_np": "रुवी भ्याली",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "304"
+  },
+  {
+    "code": "30512",
+    "name": "Kakani",
+    "name_np": "ककनी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "305"
+  },
+  {
+    "code": "30511",
+    "name": "Shivapuri",
+    "name_np": "शिवपुरी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "305"
+  },
+  {
+    "code": "30510",
+    "name": "Panchakanya",
+    "name_np": "पञ्चकन्या",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "305"
+  },
+  {
+    "code": "30509",
+    "name": "Likhu",
+    "name_np": "लिखु",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "305"
+  },
+  {
+    "code": "30508",
+    "name": "Belkotgadhi",
+    "name_np": "बेलकोटगढी",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "305"
+  },
+  {
+    "code": "30507",
+    "name": "Tarakeshwor",
+    "name_np": "तारकेश्वर",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "305"
+  },
+  {
+    "code": "30506",
+    "name": "Myagang",
+    "name_np": "म्यगङ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "305"
+  },
+  {
+    "code": "30505",
+    "name": "Kispang",
+    "name_np": "किस्पाङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "305"
+  },
+  {
+    "code": "30504",
+    "name": "Bidur",
+    "name_np": "विदुर",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "305"
+  },
+  {
+    "code": "30503",
+    "name": "Suryagadhi",
+    "name_np": "सुर्यगढी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "305"
+  },
+  {
+    "code": "30502",
+    "name": "Tadi",
+    "name_np": "तादी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "305"
+  },
+  {
+    "code": "30501",
+    "name": "Dupcheshwor",
+    "name_np": "दुप्चेश्वर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "305"
+  },
+  {
+    "code": "30611",
+    "name": "Dakshinkali",
+    "name_np": "दक्षिणकाली",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "306"
+  },
+  {
+    "code": "30610",
+    "name": "Chandragiri",
+    "name_np": "चन्द्रागिरी",
+    "type": "municipality",
+    "total_wards": 15,
+    "district_code": "306"
+  },
+  {
+    "code": "30609",
+    "name": "Kirtipur",
+    "name_np": "कीर्तिपुर",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "306"
+  },
+  {
+    "code": "30608",
+    "name": "Kathmandu",
+    "name_np": "काठमाण्डौं महा",
+    "type": "metropolitan",
+    "total_wards": 32,
+    "district_code": "306"
+  },
+  {
+    "code": "30607",
+    "name": "Nagarjun",
+    "name_np": "नागार्जुन",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "306"
+  },
+  {
+    "code": "30606",
+    "name": "Tarakeshwor",
+    "name_np": "तारकेश्वर",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "306"
+  },
+  {
+    "code": "30605",
+    "name": "Tokha",
+    "name_np": "टोखा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "306"
+  },
+  {
+    "code": "30604",
+    "name": "Budhanilkantha",
+    "name_np": "बुढानिलकण्ठ",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "306"
+  },
+  {
+    "code": "30603",
+    "name": "Gokarneshwor",
+    "name_np": "गोकर्णेश्वर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "306"
+  },
+  {
+    "code": "30602",
+    "name": "Kageshworimanohara",
+    "name_np": "कागेश्वरी मनोहरा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "306"
+  },
+  {
+    "code": "30601",
+    "name": "Shankharapur",
+    "name_np": "शङ्खरापुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "306"
+  },
+  {
+    "code": "30704",
+    "name": "Suryabinayak",
+    "name_np": "सूर्यविनायक",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "307"
+  },
+  {
+    "code": "30703",
+    "name": "Madhyapurthimi",
+    "name_np": "मध्यपुर थिमी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "307"
+  },
+  {
+    "code": "30702",
+    "name": "Bhaktapur",
+    "name_np": "भक्तपुर",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "307"
+  },
+  {
+    "code": "30701",
+    "name": "Changunarayan",
+    "name_np": "चाँगुनारायण",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "307"
+  },
+  {
+    "code": "30806",
+    "name": "Bagmati",
+    "name_np": "बागमती",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "308"
+  },
+  {
+    "code": "30805",
+    "name": "Mahankal",
+    "name_np": "महाङ्काल",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "308"
+  },
+  {
+    "code": "30804",
+    "name": "Konjyosom",
+    "name_np": "कोन्ज्योसोम",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "308"
+  },
+  {
+    "code": "30803",
+    "name": "Godawari",
+    "name_np": "गोदावरी",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "308"
+  },
+  {
+    "code": "30802",
+    "name": "Lalitpur",
+    "name_np": "ललितपुर महा",
+    "type": "metropolitan",
+    "total_wards": 29,
+    "district_code": "308"
+  },
+  {
+    "code": "30801",
+    "name": "Mahalaxmi",
+    "name_np": "महालक्ष्मी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "308"
+  },
+  {
+    "code": "30913",
+    "name": "Khanikhola",
+    "name_np": "खानीखोला",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "309"
+  },
+  {
+    "code": "30912",
+    "name": "Mahabharat",
+    "name_np": "महाभारत",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "309"
+  },
+  {
+    "code": "30911",
+    "name": "Roshi",
+    "name_np": "रोशी",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "309"
+  },
+  {
+    "code": "30910",
+    "name": "Bethanchowk",
+    "name_np": "बेथानचोक",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "309"
+  },
+  {
+    "code": "30909",
+    "name": "Panauti",
+    "name_np": "पनौती",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "309"
+  },
+  {
+    "code": "30908",
+    "name": "Namobuddha",
+    "name_np": "नमोबुद्ध",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "309"
+  },
+  {
+    "code": "30907",
+    "name": "Temal",
+    "name_np": "तेमाल",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "309"
+  },
+  {
+    "code": "30906",
+    "name": "Panchkhal",
+    "name_np": "पाँचखाल",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "309"
+  },
+  {
+    "code": "30905",
+    "name": "Dhulikhel",
+    "name_np": "धुलिखेल",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "309"
+  },
+  {
+    "code": "30904",
+    "name": "Banepa",
+    "name_np": "बनेपा",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "309"
+  },
+  {
+    "code": "30903",
+    "name": "Mandandeupur",
+    "name_np": "मण्डनदेउपुर",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "309"
+  },
+  {
+    "code": "30902",
+    "name": "Bhumlu",
+    "name_np": "भुम्लु",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "309"
+  },
+  {
+    "code": "30901",
+    "name": "Chaurideurali",
+    "name_np": "चौंरीदेउराली",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "309"
+  },
+  {
+    "code": "31008",
+    "name": "Sunapati",
+    "name_np": "सुनापति",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "310"
+  },
+  {
+    "code": "31007",
+    "name": "Doramba",
+    "name_np": "दोरम्बा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "310"
+  },
+  {
+    "code": "31006",
+    "name": "Khandadevi",
+    "name_np": "खाँडादेवी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "310"
+  },
+  {
+    "code": "31005",
+    "name": "Manthali",
+    "name_np": "मन्थली",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "310"
+  },
+  {
+    "code": "31004",
+    "name": "Ramechhap",
+    "name_np": "रामेछाप",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "310"
+  },
+  {
+    "code": "31003",
+    "name": "Likhu Tamakoshi",
+    "name_np": "लिखु तामाकोशी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "310"
+  },
+  {
+    "code": "31002",
+    "name": "Gokulganga",
+    "name_np": "गोकुलगङ्गा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "310"
+  },
+  {
+    "code": "31001",
+    "name": "Umakunda",
+    "name_np": "उमाकुण्ड",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "310"
+  },
+  {
+    "code": "31109",
+    "name": "Hariharpurgadhi",
+    "name_np": "हरिहरपुरगढी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "311"
+  },
+  {
+    "code": "31108",
+    "name": "Marin",
+    "name_np": "मरिण",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "311"
+  },
+  {
+    "code": "31107",
+    "name": "Ghyanglekh",
+    "name_np": "घ्याङलेख",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "311"
+  },
+  {
+    "code": "31106",
+    "name": "Sunkoshi",
+    "name_np": "सुनकोशी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "311"
+  },
+  {
+    "code": "31105",
+    "name": "Kamalamai",
+    "name_np": "कमलामाई",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "311"
+  },
+  {
+    "code": "31104",
+    "name": "Golanjor",
+    "name_np": "गोलन्जर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "311"
+  },
+  {
+    "code": "31103",
+    "name": "Tinpatan",
+    "name_np": "तीनपाटन",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "311"
+  },
+  {
+    "code": "31102",
+    "name": "Phikkal",
+    "name_np": "फिक्कल",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "311"
+  },
+  {
+    "code": "31101",
+    "name": "Dudhauli",
+    "name_np": "दुधौली",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "311"
+  },
+  {
+    "code": "31210",
+    "name": "Bagmati",
+    "name_np": "बाग्मति",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "312"
+  },
+  {
+    "code": "31209",
+    "name": "Bakaiya",
+    "name_np": "बकैया",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "312"
+  },
+  {
+    "code": "31208",
+    "name": "Makawanpurgadhi",
+    "name_np": "मकवानपुरगढी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "312"
+  },
+  {
+    "code": "31207",
+    "name": "Bhimphedi",
+    "name_np": "भिमफेदी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "312"
+  },
+  {
+    "code": "31206",
+    "name": "Hetauda",
+    "name_np": "हेटौडा उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 19,
+    "district_code": "312"
+  },
+  {
+    "code": "31205",
+    "name": "Manahari",
+    "name_np": "मनहरी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "312"
+  },
+  {
+    "code": "31204",
+    "name": "Raksirang",
+    "name_np": "राक्सिराङ्ग",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "312"
+  },
+  {
+    "code": "31203",
+    "name": "Kailash",
+    "name_np": "कैलाश",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "312"
+  },
+  {
+    "code": "31202",
+    "name": "Thaha",
+    "name_np": "थाहा",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "312"
+  },
+  {
+    "code": "31201",
+    "name": "Indrasarowar",
+    "name_np": "इन्द्रसरोबर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "312"
+  },
+  {
+    "code": "31307",
+    "name": "Madi",
+    "name_np": "माडी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "313"
+  },
+  {
+    "code": "31306",
+    "name": "Khairhani",
+    "name_np": "खैरहनी",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "313"
+  },
+  {
+    "code": "31305",
+    "name": "Ratnanagar",
+    "name_np": "रत्ननगर",
+    "type": "municipality",
+    "total_wards": 16,
+    "district_code": "313"
+  },
+  {
+    "code": "31304",
+    "name": "Bharatpur",
+    "name_np": "भरतपुर महा",
+    "type": "metropolitan",
+    "total_wards": 29,
+    "district_code": "313"
+  },
+  {
+    "code": "31303",
+    "name": "Ichchhakamana",
+    "name_np": "इच्छाकामना",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "313"
+  },
+  {
+    "code": "31302",
+    "name": "Kalika",
+    "name_np": "कालिका",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "313"
+  },
+  {
+    "code": "31301",
+    "name": "Rapti",
+    "name_np": "राप्ती",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "313"
+  },
+  {
+    "code": "40111",
+    "name": "Gandaki",
+    "name_np": "गण्डकी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "401"
+  },
+  {
+    "code": "40110",
+    "name": "Shahidlakhan",
+    "name_np": "शहिद लखन",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "401"
+  },
+  {
+    "code": "40109",
+    "name": "Gorkha",
+    "name_np": "गोरखा",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "401"
+  },
+  {
+    "code": "40108",
+    "name": "Palungtar",
+    "name_np": "पालुङटार",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "401"
+  },
+  {
+    "code": "40107",
+    "name": "Siranchowk",
+    "name_np": "सिरानचोक",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "401"
+  },
+  {
+    "code": "40106",
+    "name": "Bhimsenthapa",
+    "name_np": "भिमसेनथापा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "401"
+  },
+  {
+    "code": "40105",
+    "name": "Aarughat",
+    "name_np": "आरूघाट",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "401"
+  },
+  {
+    "code": "40104",
+    "name": "Dharche",
+    "name_np": "धार्चे",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "401"
+  },
+  {
+    "code": "40103",
+    "name": "Barpak Sulikot",
+    "name_np": "बारपाक सुलिकोट",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "401"
+  },
+  {
+    "code": "40102",
+    "name": "Ajirkot",
+    "name_np": "अजिरकोट",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "401"
+  },
+  {
+    "code": "40101",
+    "name": "Chumanuwri",
+    "name_np": "चुमनुव्री",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "401"
+  },
+  {
+    "code": "40204",
+    "name": "Nason",
+    "name_np": "नासोँ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "402"
+  },
+  {
+    "code": "40203",
+    "name": "Chame",
+    "name_np": "चामे",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "402"
+  },
+  {
+    "code": "40202",
+    "name": "Manang Ngisyang",
+    "name_np": "मनाङ ङिस्याङ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "402"
+  },
+  {
+    "code": "40201",
+    "name": "Narpa Bhumi",
+    "name_np": "नार्पा भूमि",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "402"
+  },
+  {
+    "code": "40305",
+    "name": "Thasang",
+    "name_np": "थासाङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "403"
+  },
+  {
+    "code": "40304",
+    "name": "Lomanthang",
+    "name_np": "लोमन्थाङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "403"
+  },
+  {
+    "code": "40303",
+    "name": "Varagung Muktichhetra",
+    "name_np": "वारागुङ मुक्तिक्षेत्र",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "403"
+  },
+  {
+    "code": "40302",
+    "name": "Gharpajhong",
+    "name_np": "घरपझोङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "403"
+  },
+  {
+    "code": "40301",
+    "name": "Lo Ghekar Damodarkunda",
+    "name_np": "लो-घेकर दामोदरकुण्ड",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "403"
+  },
+  {
+    "code": "40406",
+    "name": "Beni",
+    "name_np": "बेनी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "404"
+  },
+  {
+    "code": "40405",
+    "name": "Mangala",
+    "name_np": "मंगला",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "404"
+  },
+  {
+    "code": "40404",
+    "name": "Malika",
+    "name_np": "मालिका",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "404"
+  },
+  {
+    "code": "40403",
+    "name": "Dhawalagiri",
+    "name_np": "धवलागिरी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "404"
+  },
+  {
+    "code": "40402",
+    "name": "Raghuganga",
+    "name_np": "रघुगंगा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "404"
+  },
+  {
+    "code": "40401",
+    "name": "Annapurna",
+    "name_np": "अन्नपूर्ण",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "404"
+  },
+  {
+    "code": "40505",
+    "name": "Rupa",
+    "name_np": "रूपा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "405"
+  },
+  {
+    "code": "40504",
+    "name": "Pokhara",
+    "name_np": "पोखरा महा",
+    "type": "metropolitan",
+    "total_wards": 33,
+    "district_code": "405"
+  },
+  {
+    "code": "40503",
+    "name": "Annapurna",
+    "name_np": "अन्नपूर्ण",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "405"
+  },
+  {
+    "code": "40502",
+    "name": "Machhapuchhre",
+    "name_np": "माछापुच्छ्रे",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "405"
+  },
+  {
+    "code": "40501",
+    "name": "Madi",
+    "name_np": "मादी",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "405"
+  },
+  {
+    "code": "40608",
+    "name": "Dudhpokhari",
+    "name_np": "दूधपोखरी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "406"
+  },
+  {
+    "code": "40607",
+    "name": "Rainas",
+    "name_np": "रार्इनास",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "406"
+  },
+  {
+    "code": "40606",
+    "name": "Sundarbazar",
+    "name_np": "सुन्दरबजार",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "406"
+  },
+  {
+    "code": "40605",
+    "name": "Besishahar",
+    "name_np": "बेसीशहर",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "406"
+  },
+  {
+    "code": "40604",
+    "name": "Madhyanepal",
+    "name_np": "मध्यनेपाल",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "406"
+  },
+  {
+    "code": "40603",
+    "name": "Kwholasothar",
+    "name_np": "क्व्होलासोथार",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "406"
+  },
+  {
+    "code": "40602",
+    "name": "Marsyangdi",
+    "name_np": "मर्स्याङदी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "406"
+  },
+  {
+    "code": "40601",
+    "name": "Dordi",
+    "name_np": "दोर्दी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "406"
+  },
+  {
+    "code": "40710",
+    "name": "Aanbookhaireni",
+    "name_np": "आँबुखैरेनी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "407"
+  },
+  {
+    "code": "40709",
+    "name": "Bandipur",
+    "name_np": "वन्दिपुर",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "407"
+  },
+  {
+    "code": "40708",
+    "name": "Devghat",
+    "name_np": "देवघाट",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "407"
+  },
+  {
+    "code": "40707",
+    "name": "Rishing",
+    "name_np": "ऋषिङ्ग",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "407"
+  },
+  {
+    "code": "40706",
+    "name": "Ghiring",
+    "name_np": "घिरिङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "407"
+  },
+  {
+    "code": "40705",
+    "name": "Bhimad",
+    "name_np": "भिमाद",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "407"
+  },
+  {
+    "code": "40704",
+    "name": "Shuklagandaki",
+    "name_np": "शुक्लागण्डकी",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "407"
+  },
+  {
+    "code": "40703",
+    "name": "Myagde",
+    "name_np": "म्याग्दे",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "407"
+  },
+  {
+    "code": "40702",
+    "name": "Vyas",
+    "name_np": "व्यास",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "407"
+  },
+  {
+    "code": "40701",
+    "name": "Bhanu",
+    "name_np": "भानु",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "407"
+  },
+  {
+    "code": "40808",
+    "name": "Binayitribeni",
+    "name_np": "विनयी त्रिवेणी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "408"
+  },
+  {
+    "code": "40807",
+    "name": "Madhyabindu",
+    "name_np": "मध्यविन्दु",
+    "type": "municipality",
+    "total_wards": 15,
+    "district_code": "408"
+  },
+  {
+    "code": "40806",
+    "name": "Kawasoti",
+    "name_np": "कावासोती",
+    "type": "municipality",
+    "total_wards": 17,
+    "district_code": "408"
+  },
+  {
+    "code": "40805",
+    "name": "Devchuli",
+    "name_np": "देवचुली",
+    "type": "municipality",
+    "total_wards": 17,
+    "district_code": "408"
+  },
+  {
+    "code": "40804",
+    "name": "Hupsekot",
+    "name_np": "हुप्सेकोट",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "408"
+  },
+  {
+    "code": "40803",
+    "name": "Baudikali",
+    "name_np": "बौदीकाली",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "408"
+  },
+  {
+    "code": "40802",
+    "name": "Bulingtar",
+    "name_np": "बुलिङटार",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "408"
+  },
+  {
+    "code": "40801",
+    "name": "Gaindakot",
+    "name_np": "गैडाकोट",
+    "type": "municipality",
+    "total_wards": 18,
+    "district_code": "408"
+  },
+  {
+    "code": "40911",
+    "name": "Kaligandaki",
+    "name_np": "कालीगण्डकी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "409"
+  },
+  {
+    "code": "40910",
+    "name": "Galyang",
+    "name_np": "गल्याङ",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "409"
+  },
+  {
+    "code": "40909",
+    "name": "Waling",
+    "name_np": "वालिङ",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "409"
+  },
+  {
+    "code": "40908",
+    "name": "Chapakot",
+    "name_np": "चापाकोट",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "409"
+  },
+  {
+    "code": "40907",
+    "name": "Harinas",
+    "name_np": "हरिनास",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "409"
+  },
+  {
+    "code": "40906",
+    "name": "Biruwa",
+    "name_np": "बिरुवा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "409"
+  },
+  {
+    "code": "40905",
+    "name": "Bheerkot",
+    "name_np": "भीरकोट",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "409"
+  },
+  {
+    "code": "40904",
+    "name": "Arjunchaupari",
+    "name_np": "अर्जुनचौपारी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "409"
+  },
+  {
+    "code": "40903",
+    "name": "Aandhikhola",
+    "name_np": "आँधिखोला",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "409"
+  },
+  {
+    "code": "40902",
+    "name": "Phedikhola",
+    "name_np": "फेदीखोला",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "409"
+  },
+  {
+    "code": "40901",
+    "name": "Putalibazar",
+    "name_np": "पुतलीबजार",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "409"
+  },
+  {
+    "code": "41007",
+    "name": "Paiyun",
+    "name_np": "पैयूं",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "410"
+  },
+  {
+    "code": "41006",
+    "name": "Bihadi",
+    "name_np": "विहादी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "410"
+  },
+  {
+    "code": "41005",
+    "name": "Mahashila",
+    "name_np": "महाशिला",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "410"
+  },
+  {
+    "code": "41004",
+    "name": "Phalewas",
+    "name_np": "फलेवास",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "410"
+  },
+  {
+    "code": "41003",
+    "name": "Kushma",
+    "name_np": "कुश्मा",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "410"
+  },
+  {
+    "code": "41002",
+    "name": "Jaljala",
+    "name_np": "जलजला",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "410"
+  },
+  {
+    "code": "41001",
+    "name": "Modi",
+    "name_np": "मोदी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "410"
+  },
+  {
+    "code": "41110",
+    "name": "Jaimini",
+    "name_np": "जैमूनी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "411"
+  },
+  {
+    "code": "41109",
+    "name": "Bareng",
+    "name_np": "वरेङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "411"
+  },
+  {
+    "code": "41108",
+    "name": "Galkot",
+    "name_np": "गल्कोट",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "411"
+  },
+  {
+    "code": "41107",
+    "name": "Badigad",
+    "name_np": "वडिगाड",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "411"
+  },
+  {
+    "code": "41106",
+    "name": "Nisikhola",
+    "name_np": "निसीखोला",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "411"
+  },
+  {
+    "code": "41105",
+    "name": "Dhorpatan",
+    "name_np": "ढोरपाटन",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "411"
+  },
+  {
+    "code": "41104",
+    "name": "Tamankhola",
+    "name_np": "तमानखोला",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "411"
+  },
+  {
+    "code": "41103",
+    "name": "Tarakhola",
+    "name_np": "ताराखोला",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "411"
+  },
+  {
+    "code": "41102",
+    "name": "Kathekhola",
+    "name_np": "काठेखोला",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "411"
+  },
+  {
+    "code": "41101",
+    "name": "Baglung",
+    "name_np": "बागलुङ",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "411"
+  },
+  {
+    "code": "50103",
+    "name": "Bhume",
+    "name_np": "भूमे",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "501"
+  },
+  {
+    "code": "50102",
+    "name": "Sisne",
+    "name_np": "सिस्ने",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "501"
+  },
+  {
+    "code": "50101",
+    "name": "Puthauttarganga",
+    "name_np": "पुथा उत्तरगंगा",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "501"
+  },
+  {
+    "code": "50210",
+    "name": "Lungri",
+    "name_np": "लुङग्री",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "502"
+  },
+  {
+    "code": "50209",
+    "name": "Sunil Smriti",
+    "name_np": "सुनिल स्मृति",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "502"
+  },
+  {
+    "code": "50208",
+    "name": "Runtigadhi",
+    "name_np": "रुन्टीगढी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "502"
+  },
+  {
+    "code": "50207",
+    "name": "Rolpa",
+    "name_np": "रोल्पा",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "502"
+  },
+  {
+    "code": "50206",
+    "name": "Triveni",
+    "name_np": "त्रिवेणी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "502"
+  },
+  {
+    "code": "50205",
+    "name": "Madi",
+    "name_np": "माडी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "502"
+  },
+  {
+    "code": "50204",
+    "name": "Gangadev",
+    "name_np": "गंगादेव",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "502"
+  },
+  {
+    "code": "50203",
+    "name": "Pariwartan",
+    "name_np": "परिवर्तन",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "502"
+  },
+  {
+    "code": "50202",
+    "name": "Thabang",
+    "name_np": "थवाङ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "502"
+  },
+  {
+    "code": "50201",
+    "name": "Sunchhahari",
+    "name_np": "सुनछहरी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "502"
+  },
+  {
+    "code": "50309",
+    "name": "Sarumarani",
+    "name_np": "सरुमारानी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "503"
+  },
+  {
+    "code": "50308",
+    "name": "Airawati",
+    "name_np": "ऐरावती",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "503"
+  },
+  {
+    "code": "50307",
+    "name": "Mallarani",
+    "name_np": "मल्लरानी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "503"
+  },
+  {
+    "code": "50306",
+    "name": "Mandavi",
+    "name_np": "माण्डवी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "503"
+  },
+  {
+    "code": "50305",
+    "name": "Swargadwari",
+    "name_np": "स्वर्गद्वारी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "503"
+  },
+  {
+    "code": "50304",
+    "name": "Pyuthan",
+    "name_np": "प्यूठान",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "503"
+  },
+  {
+    "code": "50303",
+    "name": "Jhimruk",
+    "name_np": "झिमरुक",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "503"
+  },
+  {
+    "code": "50302",
+    "name": "Naubahini",
+    "name_np": "नौवहिनी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "503"
+  },
+  {
+    "code": "50301",
+    "name": "Gaumukhi",
+    "name_np": "गौमुखी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "503"
+  },
+  {
+    "code": "50412",
+    "name": "Rurukshetra",
+    "name_np": "रुरुक्षेत्र",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "504"
+  },
+  {
+    "code": "50411",
+    "name": "Chhatrakot",
+    "name_np": "छत्रकोट",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "504"
+  },
+  {
+    "code": "50410",
+    "name": "Gulmidarbar",
+    "name_np": "गुल्मी दरबार",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "504"
+  },
+  {
+    "code": "50409",
+    "name": "Resunga",
+    "name_np": "रेसुङ्गा",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "504"
+  },
+  {
+    "code": "50408",
+    "name": "Dhurkot",
+    "name_np": "धुर्कोट",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "504"
+  },
+  {
+    "code": "50407",
+    "name": "Madane",
+    "name_np": "मदाने",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "504"
+  },
+  {
+    "code": "50406",
+    "name": "Malika",
+    "name_np": "मालिका",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "504"
+  },
+  {
+    "code": "50405",
+    "name": "Ishma",
+    "name_np": "ईस्मा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "504"
+  },
+  {
+    "code": "50404",
+    "name": "Musikot",
+    "name_np": "मुसिकोट",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "504"
+  },
+  {
+    "code": "50403",
+    "name": "Chandrakot",
+    "name_np": "चन्द्रकोट",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "504"
+  },
+  {
+    "code": "50402",
+    "name": "Satyawati",
+    "name_np": "सत्यवती",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "504"
+  },
+  {
+    "code": "50401",
+    "name": "Kaligandaki",
+    "name_np": "कालीगण्डकी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "504"
+  },
+  {
+    "code": "50506",
+    "name": "Shitaganga",
+    "name_np": "शितगंगा",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "505"
+  },
+  {
+    "code": "50505",
+    "name": "Panini",
+    "name_np": "पाणिनी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "505"
+  },
+  {
+    "code": "50504",
+    "name": "Sandhikharka",
+    "name_np": "सन्धिखर्क",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "505"
+  },
+  {
+    "code": "50503",
+    "name": "Bhumikasthan",
+    "name_np": "भूमिकास्थान",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "505"
+  },
+  {
+    "code": "50502",
+    "name": "Malarani",
+    "name_np": "मालारानी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "505"
+  },
+  {
+    "code": "50501",
+    "name": "Chhatradev",
+    "name_np": "छत्रदेव",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "505"
+  },
+  {
+    "code": "50610",
+    "name": "Nisdi",
+    "name_np": "निस्दी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "506"
+  },
+  {
+    "code": "50609",
+    "name": "Mathagadhi",
+    "name_np": "माथागढी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "506"
+  },
+  {
+    "code": "50608",
+    "name": "Tinau",
+    "name_np": "तिनाउ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "506"
+  },
+  {
+    "code": "50607",
+    "name": "Rainadevichhahara",
+    "name_np": "रैनादेवी छहरा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "506"
+  },
+  {
+    "code": "50606",
+    "name": "Ribdikot",
+    "name_np": "रिब्दिकोट",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "506"
+  },
+  {
+    "code": "50605",
+    "name": "Tansen",
+    "name_np": "तानसेन",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "506"
+  },
+  {
+    "code": "50604",
+    "name": "Baganaskali",
+    "name_np": "बगनासकाली",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "506"
+  },
+  {
+    "code": "50603",
+    "name": "Rambha",
+    "name_np": "रम्भा",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "506"
+  },
+  {
+    "code": "50602",
+    "name": "Purbakhola",
+    "name_np": "पूर्वखोला",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "506"
+  },
+  {
+    "code": "50601",
+    "name": "Rampur",
+    "name_np": "रामपुर",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "506"
+  },
+  {
+    "code": "50707",
+    "name": "Susta",
+    "name_np": "सुस्ता",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "507"
+  },
+  {
+    "code": "50706",
+    "name": "Pratappur",
+    "name_np": "प्रतापपुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "507"
+  },
+  {
+    "code": "50705",
+    "name": "Sarawal",
+    "name_np": "सरावल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "507"
+  },
+  {
+    "code": "50704",
+    "name": "Palhinandan",
+    "name_np": "पाल्हीनन्दन",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "507"
+  },
+  {
+    "code": "50703",
+    "name": "Ramgram",
+    "name_np": "रामग्राम",
+    "type": "municipality",
+    "total_wards": 18,
+    "district_code": "507"
+  },
+  {
+    "code": "50702",
+    "name": "Sunwal",
+    "name_np": "सुनवल",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "507"
+  },
+  {
+    "code": "50701",
+    "name": "Bardghat",
+    "name_np": "बर्दघाट",
+    "type": "municipality",
+    "total_wards": 16,
+    "district_code": "507"
+  },
+  {
+    "code": "50816",
+    "name": "Marchawari",
+    "name_np": "मर्चवारी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "508"
+  },
+  {
+    "code": "50815",
+    "name": "Sammarimai",
+    "name_np": "सम्मरीमाई",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "508"
+  },
+  {
+    "code": "50814",
+    "name": "Kotahimai",
+    "name_np": "कोटहीमाई",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "508"
+  },
+  {
+    "code": "50813",
+    "name": "Lumbinisanskritik",
+    "name_np": "लुम्बिनी सांस्कृतिक",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "508"
+  },
+  {
+    "code": "50812",
+    "name": "Mayadevi",
+    "name_np": "मायादेवी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "508"
+  },
+  {
+    "code": "50811",
+    "name": "Siddharthanagar",
+    "name_np": "सिद्धार्थनगर",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "508"
+  },
+  {
+    "code": "50810",
+    "name": "Rohini",
+    "name_np": "रोहिणी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "508"
+  },
+  {
+    "code": "50809",
+    "name": "Omsatiya",
+    "name_np": "ओमसतिया",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "508"
+  },
+  {
+    "code": "50808",
+    "name": "Tilottama",
+    "name_np": "तिलोत्तमा",
+    "type": "municipality",
+    "total_wards": 17,
+    "district_code": "508"
+  },
+  {
+    "code": "50807",
+    "name": "Siyari",
+    "name_np": "सियारी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "508"
+  },
+  {
+    "code": "50806",
+    "name": "Shuddhodhan",
+    "name_np": "शुद्धोधन",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "508"
+  },
+  {
+    "code": "50805",
+    "name": "Gaidahawa",
+    "name_np": "गैडहवा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "508"
+  },
+  {
+    "code": "50804",
+    "name": "Kanchan",
+    "name_np": "कन्चन",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "508"
+  },
+  {
+    "code": "50803",
+    "name": "Sainamaina",
+    "name_np": "सैनामैना",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "508"
+  },
+  {
+    "code": "50802",
+    "name": "Butwal",
+    "name_np": "बुटवल उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 19,
+    "district_code": "508"
+  },
+  {
+    "code": "50801",
+    "name": "Devdaha",
+    "name_np": "देवदह",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "508"
+  },
+  {
+    "code": "50910",
+    "name": "Shuddhodhan",
+    "name_np": "सुद्धोधन",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "509"
+  },
+  {
+    "code": "50909",
+    "name": "Mayadevi",
+    "name_np": "मायादेवी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "509"
+  },
+  {
+    "code": "50908",
+    "name": "Yasodhara",
+    "name_np": "यसोधरा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "509"
+  },
+  {
+    "code": "50907",
+    "name": "Kapilvastu",
+    "name_np": "कपिलवस्तु",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "509"
+  },
+  {
+    "code": "50906",
+    "name": "Maharajgunj",
+    "name_np": "महाराजगंज",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "509"
+  },
+  {
+    "code": "50905",
+    "name": "Krishnanagar",
+    "name_np": "कृष्णनगर",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "509"
+  },
+  {
+    "code": "50904",
+    "name": "Bijaynagar",
+    "name_np": "विजयनगर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "509"
+  },
+  {
+    "code": "50903",
+    "name": "Shivraj",
+    "name_np": "शिवराज",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "509"
+  },
+  {
+    "code": "50902",
+    "name": "Buddhabhumi",
+    "name_np": "बुद्धभूमी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "509"
+  },
+  {
+    "code": "50901",
+    "name": "Banganga",
+    "name_np": "बाणगंगा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "509"
+  },
+  {
+    "code": "51010",
+    "name": "Rajpur",
+    "name_np": "राजपुर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "510"
+  },
+  {
+    "code": "51009",
+    "name": "Gadhawa",
+    "name_np": "गढवा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "510"
+  },
+  {
+    "code": "51008",
+    "name": "Rapti",
+    "name_np": "राप्ती",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "510"
+  },
+  {
+    "code": "51007",
+    "name": "Lamahi",
+    "name_np": "लमही",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "510"
+  },
+  {
+    "code": "51006",
+    "name": "Dangisharan",
+    "name_np": "दंगीशरण",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "510"
+  },
+  {
+    "code": "51005",
+    "name": "Babai",
+    "name_np": "बबई",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "510"
+  },
+  {
+    "code": "51004",
+    "name": "Shantinagar",
+    "name_np": "शान्तिनगर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "510"
+  },
+  {
+    "code": "51003",
+    "name": "Tulsipur",
+    "name_np": "तुल्सीपुर उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 19,
+    "district_code": "510"
+  },
+  {
+    "code": "51002",
+    "name": "Ghorahi",
+    "name_np": "घोराही उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 19,
+    "district_code": "510"
+  },
+  {
+    "code": "51001",
+    "name": "Bangalachuli",
+    "name_np": "बंगलाचुली",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "510"
+  },
+  {
+    "code": "51108",
+    "name": "Narainapur",
+    "name_np": "नरैनापुर",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "511"
+  },
+  {
+    "code": "51107",
+    "name": "Duduwa",
+    "name_np": "डुडुवा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "511"
+  },
+  {
+    "code": "51106",
+    "name": "Nepalgunj",
+    "name_np": "नेपालगंज उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 23,
+    "district_code": "511"
+  },
+  {
+    "code": "51105",
+    "name": "Janaki",
+    "name_np": "जानकी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "511"
+  },
+  {
+    "code": "51104",
+    "name": "Khajura",
+    "name_np": "खजुरा",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "511"
+  },
+  {
+    "code": "51103",
+    "name": "Baijanath",
+    "name_np": "बैजनाथ",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "511"
+  },
+  {
+    "code": "51102",
+    "name": "Kohalpur",
+    "name_np": "कोहलपुर",
+    "type": "municipality",
+    "total_wards": 15,
+    "district_code": "511"
+  },
+  {
+    "code": "51101",
+    "name": "Raptisonari",
+    "name_np": "राप्तीसोनारी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "511"
+  },
+  {
+    "code": "51208",
+    "name": "Badhaiyatal",
+    "name_np": "बढैयाताल",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "512"
+  },
+  {
+    "code": "51207",
+    "name": "Gulariya",
+    "name_np": "गुलरिया",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "512"
+  },
+  {
+    "code": "51206",
+    "name": "Madhuwan",
+    "name_np": "मधुवन",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "512"
+  },
+  {
+    "code": "51205",
+    "name": "Rajapur",
+    "name_np": "राजापुर",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "512"
+  },
+  {
+    "code": "51204",
+    "name": "Geruwa",
+    "name_np": "गेरुवा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "512"
+  },
+  {
+    "code": "51203",
+    "name": "Thakurbaba",
+    "name_np": "ठाकुरबाबा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "512"
+  },
+  {
+    "code": "51202",
+    "name": "Barbardiya",
+    "name_np": "बारबर्दिया",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "512"
+  },
+  {
+    "code": "51201",
+    "name": "Bansgadhi",
+    "name_np": "बाँसगढी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "512"
+  },
+  {
+    "code": "60108",
+    "name": "Chharkatangsong",
+    "name_np": "छार्का ताङसोङ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "601"
+  },
+  {
+    "code": "60107",
+    "name": "Kaike",
+    "name_np": "काईके",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "601"
+  },
+  {
+    "code": "60106",
+    "name": "Thulibheri",
+    "name_np": "ठुली भेरी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "601"
+  },
+  {
+    "code": "60105",
+    "name": "Tripurasundari",
+    "name_np": "त्रिपुरासुन्दरी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "601"
+  },
+  {
+    "code": "60104",
+    "name": "Mudkechula",
+    "name_np": "मुड्केचुला",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "601"
+  },
+  {
+    "code": "60103",
+    "name": "Jagdulla",
+    "name_np": "जगदुल्ला",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "601"
+  },
+  {
+    "code": "60102",
+    "name": "Shephoksundo",
+    "name_np": "शे फोक्सुन्डो",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "601"
+  },
+  {
+    "code": "60101",
+    "name": "Dolpobuddha",
+    "name_np": "डोल्पो बुद्ध",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "601"
+  },
+  {
+    "code": "60204",
+    "name": "Khatyad",
+    "name_np": "खत्याड",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "602"
+  },
+  {
+    "code": "60203",
+    "name": "Soru",
+    "name_np": "सोरु",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "602"
+  },
+  {
+    "code": "60202",
+    "name": "Chhayanathrara",
+    "name_np": "छायाँनाथ रारा",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "602"
+  },
+  {
+    "code": "60201",
+    "name": "Mugumkarmarong",
+    "name_np": "मुगुम कार्मारोंग",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "602"
+  },
+  {
+    "code": "60307",
+    "name": "Tajakot",
+    "name_np": "ताँजाकोट",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "603"
+  },
+  {
+    "code": "60306",
+    "name": "Adanchuli",
+    "name_np": "अदानचुली",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "603"
+  },
+  {
+    "code": "60305",
+    "name": "Sarkegad",
+    "name_np": "सर्केगाड",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "603"
+  },
+  {
+    "code": "60304",
+    "name": "Namkha",
+    "name_np": "नाम्खा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "603"
+  },
+  {
+    "code": "60303",
+    "name": "Simkot",
+    "name_np": "सिमकोट",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "603"
+  },
+  {
+    "code": "60302",
+    "name": "Kharpunath",
+    "name_np": "खार्पुनाथ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "603"
+  },
+  {
+    "code": "60301",
+    "name": "Chankheli",
+    "name_np": "चंखेली",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "603"
+  },
+  {
+    "code": "60408",
+    "name": "Hima",
+    "name_np": "हिमा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "604"
+  },
+  {
+    "code": "60407",
+    "name": "Tila",
+    "name_np": "तिला",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "604"
+  },
+  {
+    "code": "60406",
+    "name": "Tatopani",
+    "name_np": "तातोपानी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "604"
+  },
+  {
+    "code": "60405",
+    "name": "Guthichaur",
+    "name_np": "गुठिचौर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "604"
+  },
+  {
+    "code": "60404",
+    "name": "Chandannath",
+    "name_np": "चन्दननाथ",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "604"
+  },
+  {
+    "code": "60403",
+    "name": "Sinja",
+    "name_np": "सिंजा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "604"
+  },
+  {
+    "code": "60402",
+    "name": "Kankasundari",
+    "name_np": "कनकासुन्दरी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "604"
+  },
+  {
+    "code": "60401",
+    "name": "Patarasi",
+    "name_np": "पातारासी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "604"
+  },
+  {
+    "code": "60509",
+    "name": "Shuva Kalika",
+    "name_np": "शुभ कालीका",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "605"
+  },
+  {
+    "code": "60508",
+    "name": "Mahawai",
+    "name_np": "महावै",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "605"
+  },
+  {
+    "code": "60507",
+    "name": "Tilagufa",
+    "name_np": "तिलागुफा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "605"
+  },
+  {
+    "code": "60506",
+    "name": "Khandachakra",
+    "name_np": "खाँडाचक्र",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "605"
+  },
+  {
+    "code": "60505",
+    "name": "Narharinath",
+    "name_np": "नरहरिनाथ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "605"
+  },
+  {
+    "code": "60504",
+    "name": "Sannitriveni",
+    "name_np": "सान्नी त्रिवेणी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "605"
+  },
+  {
+    "code": "60503",
+    "name": "Raskot",
+    "name_np": "रास्कोट",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "605"
+  },
+  {
+    "code": "60502",
+    "name": "Pachaljharana",
+    "name_np": "पचालझरना",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "605"
+  },
+  {
+    "code": "60501",
+    "name": "Palata",
+    "name_np": "पलाता",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "605"
+  },
+  {
+    "code": "60611",
+    "name": "Gurans",
+    "name_np": "गुराँस",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "606"
+  },
+  {
+    "code": "60610",
+    "name": "Dungeshwor",
+    "name_np": "डुंगेश्वर",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "606"
+  },
+  {
+    "code": "60609",
+    "name": "Bhagawatimai",
+    "name_np": "भगवतीमाई",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "606"
+  },
+  {
+    "code": "60608",
+    "name": "Narayan",
+    "name_np": "नारायण",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "606"
+  },
+  {
+    "code": "60607",
+    "name": "Dullu",
+    "name_np": "दुल्लु",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "606"
+  },
+  {
+    "code": "60606",
+    "name": "Chamundabindrasaini",
+    "name_np": "चामुण्डा विन्द्रासैनी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "606"
+  },
+  {
+    "code": "60605",
+    "name": "Aathabis",
+    "name_np": "आठबीस",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "606"
+  },
+  {
+    "code": "60604",
+    "name": "Thantikandh",
+    "name_np": "ठाँटीकाँध",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "606"
+  },
+  {
+    "code": "60603",
+    "name": "Bhairabi",
+    "name_np": "भैरवी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "606"
+  },
+  {
+    "code": "60602",
+    "name": "Mahabu",
+    "name_np": "महावु",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "606"
+  },
+  {
+    "code": "60601",
+    "name": "Naumule",
+    "name_np": "नौमुले",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "606"
+  },
+  {
+    "code": "60707",
+    "name": "Nalgad",
+    "name_np": "नलगाड",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "607"
+  },
+  {
+    "code": "60706",
+    "name": "Bheri",
+    "name_np": "भेरी",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "607"
+  },
+  {
+    "code": "60705",
+    "name": "Shibalaya",
+    "name_np": "शिवालय",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "607"
+  },
+  {
+    "code": "60704",
+    "name": "Chhedagad",
+    "name_np": "छेडागाड",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "607"
+  },
+  {
+    "code": "60703",
+    "name": "Junichaande",
+    "name_np": "जुनीचाँदे",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "607"
+  },
+  {
+    "code": "60702",
+    "name": "Kushe",
+    "name_np": "कुसे",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "607"
+  },
+  {
+    "code": "60701",
+    "name": "Barekot",
+    "name_np": "बारेकोट",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "607"
+  },
+  {
+    "code": "60806",
+    "name": "Chaurjahari",
+    "name_np": "चौरजहारी",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "608"
+  },
+  {
+    "code": "60805",
+    "name": "Triveni",
+    "name_np": "त्रिवेणी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "608"
+  },
+  {
+    "code": "60804",
+    "name": "Musikot",
+    "name_np": "मुसिकोट",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "608"
+  },
+  {
+    "code": "60803",
+    "name": "Banphikot",
+    "name_np": "बाँफिकोट",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "608"
+  },
+  {
+    "code": "60802",
+    "name": "Sanibheri",
+    "name_np": "सानी भेरी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "608"
+  },
+  {
+    "code": "60801",
+    "name": "Aathbiskot",
+    "name_np": "आठबिसकोट",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "608"
+  },
+  {
+    "code": "60910",
+    "name": "Kapurkot",
+    "name_np": "कपुरकोट",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "609"
+  },
+  {
+    "code": "60909",
+    "name": "Triveni",
+    "name_np": "त्रिवेणी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "609"
+  },
+  {
+    "code": "60908",
+    "name": "Kalimati",
+    "name_np": "कालिमाटी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "609"
+  },
+  {
+    "code": "60907",
+    "name": "Sharada",
+    "name_np": "शारदा",
+    "type": "municipality",
+    "total_wards": 15,
+    "district_code": "609"
+  },
+  {
+    "code": "60906",
+    "name": "Chhatreshwori",
+    "name_np": "छत्रेश्वरी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "609"
+  },
+  {
+    "code": "60905",
+    "name": "Bagchaur",
+    "name_np": "बागचौर",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "609"
+  },
+  {
+    "code": "60904",
+    "name": "Siddha Kumakh",
+    "name_np": "सिद्ध कुमाख",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "609"
+  },
+  {
+    "code": "60903",
+    "name": "Bangadkupinde",
+    "name_np": "बनगाड कुपिण्डे",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "609"
+  },
+  {
+    "code": "60902",
+    "name": "Kumakh",
+    "name_np": "कुमाख",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "609"
+  },
+  {
+    "code": "60901",
+    "name": "Darma",
+    "name_np": "दार्मा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "609"
+  },
+  {
+    "code": "61009",
+    "name": "Chaukune",
+    "name_np": "चौकुने",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "610"
+  },
+  {
+    "code": "61008",
+    "name": "Panchapuri",
+    "name_np": "पञ्चपुरी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "610"
+  },
+  {
+    "code": "61007",
+    "name": "Barahatal",
+    "name_np": "बराहताल",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "610"
+  },
+  {
+    "code": "61006",
+    "name": "Birendranagar",
+    "name_np": "बीरेन्द्रनगर",
+    "type": "municipality",
+    "total_wards": 16,
+    "district_code": "610"
+  },
+  {
+    "code": "61005",
+    "name": "Bheriganga",
+    "name_np": "भेरीगंगा",
+    "type": "municipality",
+    "total_wards": 13,
+    "district_code": "610"
+  },
+  {
+    "code": "61004",
+    "name": "Gurbhakot",
+    "name_np": "गुर्भाकोट",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "610"
+  },
+  {
+    "code": "61003",
+    "name": "Lekbeshi",
+    "name_np": "लेकवेशी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "610"
+  },
+  {
+    "code": "61002",
+    "name": "Chingad",
+    "name_np": "चिङ्गाड",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "610"
+  },
+  {
+    "code": "61001",
+    "name": "Simta",
+    "name_np": "सिम्ता",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "610"
+  },
+  {
+    "code": "70109",
+    "name": "Triveni",
+    "name_np": "त्रिवेणी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "701"
+  },
+  {
+    "code": "70108",
+    "name": "Budhiganga",
+    "name_np": "बुढीगंगा",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "701"
+  },
+  {
+    "code": "70107",
+    "name": "Khaptad Chhededaha",
+    "name_np": "खप्तड छेडेदह",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "701"
+  },
+  {
+    "code": "70106",
+    "name": "Badimalika",
+    "name_np": "बडीमालिका",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "701"
+  },
+  {
+    "code": "70105",
+    "name": "Jagannath",
+    "name_np": "जगन्‍नाथ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "701"
+  },
+  {
+    "code": "70104",
+    "name": "Swamikartik Khapar",
+    "name_np": "स्वामीकार्तिक खापर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "701"
+  },
+  {
+    "code": "70103",
+    "name": "Budhinanda",
+    "name_np": "बुढीनन्दा",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "701"
+  },
+  {
+    "code": "70102",
+    "name": "Gaumul",
+    "name_np": "गौमुल",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "701"
+  },
+  {
+    "code": "70101",
+    "name": "Himali",
+    "name_np": "हिमाली",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "701"
+  },
+  {
+    "code": "70212",
+    "name": "Khaptadchhanna",
+    "name_np": "खप्तडछान्ना",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "702"
+  },
+  {
+    "code": "70211",
+    "name": "Thalara",
+    "name_np": "थलारा",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "702"
+  },
+  {
+    "code": "70210",
+    "name": "Bitthadchir",
+    "name_np": "वित्थडचिर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "702"
+  },
+  {
+    "code": "70209",
+    "name": "Kedarasyu",
+    "name_np": "केदारस्युँ",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "702"
+  },
+  {
+    "code": "70208",
+    "name": "Durgathali",
+    "name_np": "दुर्गाथली",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "702"
+  },
+  {
+    "code": "70207",
+    "name": "Chhabispathivera",
+    "name_np": "छबिसपाथिभेरा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "702"
+  },
+  {
+    "code": "70206",
+    "name": "Jayaprithvi",
+    "name_np": "जयपृथ्वी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "702"
+  },
+  {
+    "code": "70205",
+    "name": "Masta",
+    "name_np": "मष्टा",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "702"
+  },
+  {
+    "code": "70204",
+    "name": "Talkot",
+    "name_np": "तलकोट",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "702"
+  },
+  {
+    "code": "70203",
+    "name": "Surma",
+    "name_np": "सूर्मा",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "702"
+  },
+  {
+    "code": "70202",
+    "name": "Bungal",
+    "name_np": "बुंगल",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "702"
+  },
+  {
+    "code": "70201",
+    "name": "Saipal",
+    "name_np": "साइपाल",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "702"
+  },
+  {
+    "code": "70309",
+    "name": "Lekam",
+    "name_np": "लेकम",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "703"
+  },
+  {
+    "code": "70308",
+    "name": "Malikarjun",
+    "name_np": "मालिकार्जुन",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "703"
+  },
+  {
+    "code": "70307",
+    "name": "Shailyashikhar",
+    "name_np": "शैल्यशिखर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "703"
+  },
+  {
+    "code": "70306",
+    "name": "Marma",
+    "name_np": "मार्मा",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "703"
+  },
+  {
+    "code": "70305",
+    "name": "Apihimal",
+    "name_np": "अपिहिमाल",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "703"
+  },
+  {
+    "code": "70304",
+    "name": "Naugad",
+    "name_np": "नौगाड",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "703"
+  },
+  {
+    "code": "70303",
+    "name": "Mahakali",
+    "name_np": "महाकाली",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "703"
+  },
+  {
+    "code": "70302",
+    "name": "Duhun",
+    "name_np": "दुहुँ",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "703"
+  },
+  {
+    "code": "70301",
+    "name": "Vyans",
+    "name_np": "ब्याँस",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "703"
+  },
+  {
+    "code": "70410",
+    "name": "Sigas",
+    "name_np": "सिगास",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "704"
+  },
+  {
+    "code": "70409",
+    "name": "Patan",
+    "name_np": "पाटन",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "704"
+  },
+  {
+    "code": "70408",
+    "name": "Melauli",
+    "name_np": "मेलौली",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "704"
+  },
+  {
+    "code": "70407",
+    "name": "Shivanath",
+    "name_np": "शिवनाथ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "704"
+  },
+  {
+    "code": "70406",
+    "name": "Pancheshwor",
+    "name_np": "पञ्चेश्वर",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "704"
+  },
+  {
+    "code": "70405",
+    "name": "Dasharathchand",
+    "name_np": "दशरथचन्द",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "704"
+  },
+  {
+    "code": "70404",
+    "name": "Sunarya",
+    "name_np": "सुर्नया",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "704"
+  },
+  {
+    "code": "70403",
+    "name": "Purchaudi",
+    "name_np": "पुर्चौडी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "704"
+  },
+  {
+    "code": "70402",
+    "name": "Dogdakedar",
+    "name_np": "दोगडाकेदार",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "704"
+  },
+  {
+    "code": "70401",
+    "name": "Dilasaini",
+    "name_np": "डीलासैनी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "704"
+  },
+  {
+    "code": "70507",
+    "name": "Ganyapadhura",
+    "name_np": "गन्यापधुरा",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "705"
+  },
+  {
+    "code": "70506",
+    "name": "Aalital",
+    "name_np": "आलिताल",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "705"
+  },
+  {
+    "code": "70505",
+    "name": "Parshuram",
+    "name_np": "परशुराम",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "705"
+  },
+  {
+    "code": "70504",
+    "name": "Bhageshwor",
+    "name_np": "भागेश्वर",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "705"
+  },
+  {
+    "code": "70503",
+    "name": "Ajayameru",
+    "name_np": "अजयमेरु",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "705"
+  },
+  {
+    "code": "70502",
+    "name": "Amargadhi",
+    "name_np": "अमरगढी",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "705"
+  },
+  {
+    "code": "70501",
+    "name": "Navadurga",
+    "name_np": "नवदुर्गा",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "705"
+  },
+  {
+    "code": "70609",
+    "name": "Jorayal",
+    "name_np": "जोरायल",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "706"
+  },
+  {
+    "code": "70608",
+    "name": "Badikedar",
+    "name_np": "बडीकेदार",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "706"
+  },
+  {
+    "code": "70607",
+    "name": "Bogatan Phudsil",
+    "name_np": "बोगटान फुड्सिल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "706"
+  },
+  {
+    "code": "70606",
+    "name": "Kisingh",
+    "name_np": "के.आई.सिं.",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "706"
+  },
+  {
+    "code": "70605",
+    "name": "Dipayalsilgadhi",
+    "name_np": "दिपायल सिलगढी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "706"
+  },
+  {
+    "code": "70604",
+    "name": "Shikhar",
+    "name_np": "शिखर",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "706"
+  },
+  {
+    "code": "70603",
+    "name": "Aadarsha",
+    "name_np": "आदर्श",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "706"
+  },
+  {
+    "code": "70602",
+    "name": "Sayal",
+    "name_np": "सायल",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "706"
+  },
+  {
+    "code": "70601",
+    "name": "Purbichauki",
+    "name_np": "पूर्वीचौकी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "706"
+  },
+  {
+    "code": "70710",
+    "name": "Turmakhad",
+    "name_np": "तुर्माखाँद",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "707"
+  },
+  {
+    "code": "70709",
+    "name": "Dhakari",
+    "name_np": "ढकारी",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "707"
+  },
+  {
+    "code": "70708",
+    "name": "Kamalbazar",
+    "name_np": "कमलबजार",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "707"
+  },
+  {
+    "code": "70707",
+    "name": "Bannigadhijaygadh",
+    "name_np": "बान्निगढी जयगढ",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "707"
+  },
+  {
+    "code": "70706",
+    "name": "Mangalsen",
+    "name_np": "मंगलसेन",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "707"
+  },
+  {
+    "code": "70705",
+    "name": "Chaurpati",
+    "name_np": "चौरपाटी",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "707"
+  },
+  {
+    "code": "70704",
+    "name": "Sanfebagar",
+    "name_np": "साँफेबगर",
+    "type": "municipality",
+    "total_wards": 14,
+    "district_code": "707"
+  },
+  {
+    "code": "70703",
+    "name": "Mellekh",
+    "name_np": "मेल्लेख",
+    "type": "municipality",
+    "total_wards": 8,
+    "district_code": "707"
+  },
+  {
+    "code": "70702",
+    "name": "Ramaroshan",
+    "name_np": "रामारोशन",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "707"
+  },
+  {
+    "code": "70701",
+    "name": "Panchadewalbinayak",
+    "name_np": "पन्चदेवल विनायक",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "707"
+  },
+  {
+    "code": "70813",
+    "name": "Dhangadhi",
+    "name_np": "धनगढी उपमहा",
+    "type": "sub_metropolitan",
+    "total_wards": 19,
+    "district_code": "708"
+  },
+  {
+    "code": "70812",
+    "name": "Kailari",
+    "name_np": "कैलारी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "708"
+  },
+  {
+    "code": "70811",
+    "name": "Bhajani",
+    "name_np": "भजनी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "708"
+  },
+  {
+    "code": "70810",
+    "name": "Tikapur",
+    "name_np": "टिकापुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "708"
+  },
+  {
+    "code": "70809",
+    "name": "Joshipur",
+    "name_np": "जोशीपुर",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "708"
+  },
+  {
+    "code": "70808",
+    "name": "Janaki",
+    "name_np": "जानकी",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "708"
+  },
+  {
+    "code": "70807",
+    "name": "Lamkichuha",
+    "name_np": "लम्कीचुहा",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "708"
+  },
+  {
+    "code": "70806",
+    "name": "Bardgoriya",
+    "name_np": "बर्दगोरिया",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "708"
+  },
+  {
+    "code": "70805",
+    "name": "Ghodaghodi",
+    "name_np": "घोडाघोडी",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "708"
+  },
+  {
+    "code": "70804",
+    "name": "Gauriganga",
+    "name_np": "गौरीगंगा",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "708"
+  },
+  {
+    "code": "70803",
+    "name": "Godawari",
+    "name_np": "गोदावरी",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "708"
+  },
+  {
+    "code": "70802",
+    "name": "Chure",
+    "name_np": "चुरे",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "708"
+  },
+  {
+    "code": "70801",
+    "name": "Mohanyal",
+    "name_np": "मोहन्याल",
+    "type": "municipality",
+    "total_wards": 7,
+    "district_code": "708"
+  },
+  {
+    "code": "70909",
+    "name": "Beldandi",
+    "name_np": "बेलडाडी",
+    "type": "municipality",
+    "total_wards": 5,
+    "district_code": "709"
+  },
+  {
+    "code": "70908",
+    "name": "Belauri",
+    "name_np": "बेलौरी",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "709"
+  },
+  {
+    "code": "70907",
+    "name": "Punarbas",
+    "name_np": "पुर्नवास",
+    "type": "municipality",
+    "total_wards": 11,
+    "district_code": "709"
+  },
+  {
+    "code": "70906",
+    "name": "Laljhadi",
+    "name_np": "लालझाडी",
+    "type": "municipality",
+    "total_wards": 6,
+    "district_code": "709"
+  },
+  {
+    "code": "70905",
+    "name": "Mahakali",
+    "name_np": "महाकाली",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "709"
+  },
+  {
+    "code": "70904",
+    "name": "Bheemdatta",
+    "name_np": "भीमदत्त",
+    "type": "municipality",
+    "total_wards": 19,
+    "district_code": "709"
+  },
+  {
+    "code": "70903",
+    "name": "Bedkot",
+    "name_np": "वेदकोट",
+    "type": "municipality",
+    "total_wards": 10,
+    "district_code": "709"
+  },
+  {
+    "code": "70902",
+    "name": "Shuklaphanta",
+    "name_np": "शुक्लाफाँटा",
+    "type": "municipality",
+    "total_wards": 12,
+    "district_code": "709"
+  },
+  {
+    "code": "70901",
+    "name": "Krishnapur",
+    "name_np": "कृष्णपुर",
+    "type": "municipality",
+    "total_wards": 9,
+    "district_code": "709"
+  }
+]

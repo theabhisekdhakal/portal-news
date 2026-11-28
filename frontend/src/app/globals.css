@@ -1,0 +1,301 @@
+@import "tailwindcss";
+
+/* Manual (not OS-preference) dark mode: toggled by the reader's Settings page
+   choice, persisted in the np_theme cookie, applied as data-theme on <html>
+   in app/layout.tsx. Makes every `dark:` utility below respond to that
+   attribute instead of `prefers-color-scheme`. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  /* BBC News-style masthead red — used for the header rule, section markers,
+     "Breaking" labels and active nav underlines throughout. */
+  --color-brand: #bb1919;
+  --color-brand-dark: #8b1313;
+  /* Warm marigold yellow — paired with brand red for the Hamropatro/Nepali
+     Patro-style chrome (header/footer accent bars). Used sparingly, never as
+     body text, so it stays legible on white. */
+  --color-accent: #f6b91a;
+}
+
+/* Only `body` clips horizontal overflow (the `.full-bleed` 100vw trick below) —
+   `html` is left at its default `visible` so its overflow propagates to the
+   viewport (CSS Overflow §3.3) instead of `body` becoming its own scroll
+   container. A `body`-and-`html` pair both set to non-visible overflow makes
+   `body` a real (non-scrolling) scroll container, which breaks `position:
+   sticky` for any of its children — e.g. the site header — since sticky binds
+   to the nearest scroll container, not the viewport, once one exists. */
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Laptop screens: at 100% browser zoom the site read too large, and looked
+   right at 75% — so scale the root font size to 75% there. Tailwind's sizes,
+   spacing and max-widths are all rem-based, so the whole layout shrinks with
+   it; media queries still use the browser's default 16px, so breakpoints
+   don't move. Phones/tablets and 1920px+ monitors keep the normal size. */
+@media (min-width: 1024px) and (max-width: 1919.98px) {
+  html {
+    font-size: 75%;
+  }
+}
+
+/* "Pop" for a date that has a festival/event: a gentle scale + expanding ring so the
+   reader notices it's clickable. Motion is dropped for reduced-motion users. */
+@keyframes event-pop {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgb(187 25 25 / 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 8px rgb(187 25 25 / 0);
+  }
+}
+
+.event-pop {
+  animation: event-pop 2.2s ease-in-out infinite;
+}
+
+.event-pop:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .event-pop {
+    animation: none;
+  }
+}
+
+/* Header pills for Calendar / Horoscope: a small attention "pop" every few seconds, and a bigger
+   lift + shadow on hover/focus (the idle animation is dropped then, since a running animation
+   would override the hover transform). Pressed shrinks slightly. No motion for reduced-motion users. */
+@keyframes nav-pop {
+  0%, 84%, 100% {
+    transform: scale(1);
+  }
+  92% {
+    transform: translateY(-2px);
+  }
+}
+
+/* Lifts without growing: scaling the side-by-side buttons made them overlap each other. */
+.nav-pop {
+  transition: transform 0.18s ease-out, box-shadow 0.18s ease-out, background-color 0.18s, border-color 0.18s, color 0.18s;
+  animation: nav-pop 4s ease-in-out infinite;
+}
+
+.nav-pop:hover,
+.nav-pop:focus-visible {
+  animation: none;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgb(187 25 25 / 0.25);
+}
+
+.nav-pop:active {
+  animation: none;
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-pop {
+    animation: none;
+    transition: none;
+  }
+  .nav-pop:hover,
+  .nav-pop:focus-visible,
+  .nav-pop:active {
+    transform: none;
+  }
+}
+
+/* Right-edge dock for Calendar / Horoscope: every few seconds it nudges out from the screen edge
+   to catch the eye; on hover/focus it stays put while the label opens. */
+@keyframes dock-pop {
+  0%, 84%, 100% {
+    transform: translateX(0);
+  }
+  92% {
+    transform: translateX(-8px);
+  }
+}
+
+.dock-pop {
+  transition: background-color 0.18s, color 0.18s, border-color 0.18s;
+  animation: dock-pop 4s ease-in-out infinite;
+}
+
+.dock-pop:hover,
+.dock-pop:focus-visible {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dock-pop {
+    animation: none;
+  }
+}
+
+/* Decorative icons behind the login/register card: a slow bob. */
+@keyframes float-soft {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+.float-soft {
+  animation: float-soft 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-soft {
+    animation: none;
+  }
+}
+
+/* Icon inside a bar button: a small bounce every few seconds so the buttons read as clickable. */
+@keyframes icon-pop {
+  0%, 84%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  92% {
+    transform: translateY(-3px) scale(1.2);
+  }
+}
+
+.icon-pop {
+  display: inline-block;
+  animation: icon-pop 4s ease-in-out infinite;
+}
+
+a:hover > .icon-pop,
+a:focus-visible > .icon-pop {
+  animation: none;
+  transform: scale(1.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .icon-pop {
+    animation: none;
+  }
+}
+
+/* Date link text: accent colour, lifts slightly on hover, and an underline draws in from the
+   left on hover/focus (also when the parent link is hovered) and thickens while pressed. */
+.date-link {
+  color: var(--color-brand);
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 2px;
+  padding-bottom: 2px;
+  /* No `display` here: unlayered CSS would beat Tailwind's `hidden`/`2xl:hidden` on the header
+     spans. Header spans are flex items already; elsewhere add `inline-block` for the lift. */
+  transition: background-size 0.3s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.date-link:hover,
+a:hover > .date-link,
+a:focus-visible > .date-link {
+  background-size: 100% 2px;
+  transform: translateY(-1px) scale(1.03);
+  color: var(--color-brand-dark);
+}
+
+.date-link:active,
+a:active > .date-link {
+  background-size: 100% 3px;
+  transform: scale(0.98);
+}
+
+/* Brand red is too dim on the dark page background. */
+[data-theme="dark"] .date-link {
+  color: #ff7b7b;
+}
+
+[data-theme="dark"] .date-link:hover,
+[data-theme="dark"] a:hover > .date-link,
+[data-theme="dark"] a:focus-visible > .date-link {
+  color: #ffa3a3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .date-link {
+    transition: none;
+  }
+  .date-link:hover,
+  a:hover > .date-link,
+  a:focus-visible > .date-link,
+  .date-link:active,
+  a:active > .date-link {
+    transform: none;
+  }
+}
+
+/* Breaks a child out of `main`'s centered max-w container to span the full
+   viewport width — for banners/tickers that should reach both edges instead
+   of leaving the ad gutters empty. */
+.full-bleed {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* TV-style breaking-news crawl (BreakingNewsTicker): slides the track left by
+   exactly one headline-group width, then restarts — the next copy is in the
+   same spot by then, so the loop is seamless. Distance and duration are set
+   inline from the measured width so the speed stays constant. */
+@keyframes breaking-crawl {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-1 * var(--crawl-distance, 0px)));
+  }
+}
+
+.breaking-crawl {
+  animation-name: breaking-crawl;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Hides the scrollbar on an internally-scrolling element (e.g. the sticky
+   article pane on /news/[slug]) without disabling scrolling itself — the
+   reader still scrolls it with wheel/trackpad/touch/keyboard, there's just
+   no track drawn down the side. */
+.no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* old Edge/IE */
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, new Edge */
+}
+
+/* Dark-mode text-color safety net: most content components (news cards,
+   headlines, forms, dashboards, etc.) hard-code near-black Tailwind neutral
+   text colors with no matching `dark:` variant, so switching to the dark
+   theme left that text unreadable against the now-dark page background.
+   Rather than retrofitting a `dark:` class onto every one of them, repaint
+   the common near-black text utilities light whenever the reader's theme
+   is dark — this selector's extra specificity intentionally wins over the
+   plain (light-mode-authored) utility class it targets. */
+[data-theme="dark"] .text-neutral-950,
+[data-theme="dark"] .text-neutral-900,
+[data-theme="dark"] .text-neutral-800,
+[data-theme="dark"] .text-neutral-700 {
+  color: #e5e5e5;
+}

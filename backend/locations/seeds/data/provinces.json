@@ -1,0 +1,37 @@
+[
+  {
+    "code": "P1",
+    "name": "Koshi",
+    "name_np": "कोशी प्रदेश"
+  },
+  {
+    "code": "P2",
+    "name": "Madhesh",
+    "name_np": "मधेश प्रदेश"
+  },
+  {
+    "code": "P3",
+    "name": "Bagmati",
+    "name_np": "बागमति प्रदेश"
+  },
+  {
+    "code": "P4",
+    "name": "Gandaki",
+    "name_np": "गण्डकी प्रदेश"
+  },
+  {
+    "code": "P5",
+    "name": "Lumbini",
+    "name_np": "लुम्बिनी प्रदेश"
+  },
+  {
+    "code": "P6",
+    "name": "Karnali",
+    "name_np": "कर्णाली प्रदेश"
+  },
+  {
+    "code": "P7",
+    "name": "Sudurpashchim",
+    "name_np": "सुदुरपश्चिम प्रदेश"
+  }
+]

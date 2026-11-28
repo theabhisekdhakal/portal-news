@@ -1,0 +1,24 @@
+services:
+  frontend:
+    build:
+      context: .
+      args:
+        # Same value as the runtime API_BASE_URL below — the build only uses
+        # it to allow that host in the image optimizer (see Dockerfile).
+        API_BASE_URL: ${API_BASE_URL:-http://host.docker.internal:8000/api/v1}
+    ports:
+      - '3000:3000'
+    restart: unless-stopped
+    environment:
+      # host.docker.internal reaches a Django dev server running on your host
+      # machine (e.g. `python manage.py runserver 0.0.0.0:8000` in ../backend,
+      # with host.docker.internal added to its ALLOWED_HOSTS) from inside the
+      # container. Point this at a real deployed API instead once you have
+      # one. See .env.example for what this needs to include (/api/v1).
+      API_BASE_URL: ${API_BASE_URL:-http://host.docker.internal:8000/api/v1}
+      # Public origin for canonical/share URLs (see .env.example).
+      SITE_URL: ${SITE_URL:-http://localhost:3000}
+    extra_hosts:
+      # Docker Desktop (Windows/Mac) resolves this automatically; this line
+      # makes the same compose file work unmodified on Linux Docker Engine.
+      - 'host.docker.internal:host-gateway'
